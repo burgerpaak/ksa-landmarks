@@ -225,7 +225,7 @@ def render_card(item):
         grade = ''
     type_badge = f'<span class="type-badge" aria-label="Type: {esc(type_label)}" title="{esc(type_description)}">{esc(type_label)}</span>'
     relationship_tag = (f'<span>{esc(item["tag"])}</span>'
-                        if item["city_key"] == "riyadh" and item["phase_key"] == "phase-1" else "")
+                        if item["city_key"] == "riyadh" and item["phase_key"] == "phase-1" and item.get("tag") else "")
     tag = f'<div class="card-tags">{type_badge}{relationship_tag}</div>'
     sources = "".join(f'<li>{link(url, label)}</li>' for label, url in item["sources"])
     reason = f'<h5>제외 사유</h5><p>{esc(item.get("exclusion_reason", "사용자 제외 결정"))}</p>' if state == "excluded" else ""
@@ -321,6 +321,8 @@ def build_research(root: Path, output_dir: Path, palette: str, phase=1):
         phase2_images = json.loads(image_file.read_text(encoding='utf-8'))['candidates'] if image_file.exists() else {}
         candidates, date = data['candidates'] + data.get('common_models', []), data['checked_at']
         cities = (("jeddah", "Jeddah", "건축물 · 조형물"), ("dammam", "Dammam", "건축물 · 조형물"), ("khobar", "Khobar", "건축물 · 조형물"))
+        if any(c["city"] == "Riyadh" for c in data["candidates"]):
+            cities = (("riyadh", "Riyadh", "건축물 · 조형물"),) + cities
         if data.get('common_models'):
             cities += (("common", "공통 배치용 모델", "여러 장소에 반복 배치 · 설치 위치 미지정"),)
         for c in candidates:

@@ -1649,6 +1649,70 @@
         ],
         "note": "동·서 터미널의 기존 장소 핀 중간을 보기 중심으로 사용. 납품 좌표가 아님."
       }
+    },
+    {
+      "id": "N94",
+      "name": "NHC Innovation",
+      "city": "Riyadh",
+      "area": "Al Sahafah · King Fahd Road",
+      "landmark_type": "tower",
+      "visual_character": "유리 입면 위로 세로 부재가 반복되고, 하부에서 갈라져 올라가는 곡선형 외곽 프레임이 특징인 타워.",
+      "overview": "사용자가 지정한 리야드 King Fahd Road의 타워로, Balady+에 NHC Innovation으로 등록된 장소다. NHC Innovation은 NHC 그룹의 기술 기업으로 부동산·도시 서비스 분야의 디지털 플랫폼을 개발·운영한다. 회사의 공식 본사 안내 위치는 이 카드의 지정 위치와 달라, 해당 타워의 입주·이전 관계는 추가 확인이 필요하다.",
+      "evidence": "Balady+에서 NHC Innovation 명칭, 정보기술 서비스 분류, 7587 King Fahd Road·Al Sahafah 주소와 외관 사진을 확인했다. 사용자 제공 Google Maps 핀(24.808196, 46.625382)과 Balady+ 링크 좌표(24.808217, 46.625384)는 약 2.3m 차이다. 공식 연락처 페이지는 Al Yasmin·King Abdulaziz Road 및 별도 핀(24.8204375, 46.6435625)을 안내하므로 동일 본사 위치로 확정하지 않았다.",
+      "remaining": "공식 본사 안내와 지정 타워의 관계·현재 입주 및 준공 상태·제작 범위 확인. 평면·배치도 미확보, 치수·납품용 정밀 좌표 미검증.",
+      "map_search_url": "https://www.google.com/maps/place/24%C2%B048'29.5%22N+46%C2%B037'31.4%22E/@24.8081724,46.6254328,222m/data=!3m1!1e3!4m4!3m3!8m2!3d24.808196!4d46.625382",
+      "image_search_name": "NHC Innovation Tower",
+      "map_record": {
+        "status": "coordinate_matched",
+        "url": "https://www.google.com/maps/place/24%C2%B048'29.5%22N+46%C2%B037'31.4%22E/@24.8081724,46.6254328,222m/data=!3m1!1e3!4m4!3m3!8m2!3d24.808196!4d46.625382",
+        "coordinate_strings": [
+          "24.808196",
+          "46.625382"
+        ],
+        "checked_at": "2026-11-30",
+        "note": "사용자 지정 핀. 건물 공식 명칭·현재 본사 여부와 납품 정밀 좌표는 미확정.",
+        "provided_coordinates": {
+          "balady": [
+            "24.808217",
+            "46.625384"
+          ],
+          "google_maps": [
+            "24.808196",
+            "46.625382"
+          ]
+        }
+      },
+      "esri_view": {
+        "level": 19
+      },
+      "sources": [
+        {
+          "title": "사용자 제공 Balady+ 장소",
+          "url": "https://global-web.baladyplus.sa/place/8301054679?ct=place&id=8301054679&lat=24.808217&lng=46.625384&name=NHC%20Innovation&lang=en"
+        },
+        {
+          "title": "사용자 제공 Google Maps 핀",
+          "url": "https://www.google.com/maps/place/24%C2%B048'29.5%22N+46%C2%B037'31.4%22E/@24.8081724,46.6254328,222m/data=!3m1!1e3!4m4!3m3!8m2!3d24.808196!4d46.625382"
+        },
+        {
+          "title": "NHC Innovation 기업 소개",
+          "url": "https://nhci.sa/en/about-us"
+        },
+        {
+          "title": "NHC Innovation 공식 본사 안내",
+          "url": "https://nhci.sa/en/nhc-innovation/contact-us"
+        }
+      ],
+      "duplicate_check": "Reference·Balady+ 보유 목록·Archive·Phase 1·Phase 2의 명칭 및 인근 좌표 대조에서 동일 항목 미발견. 모델 파일의 형상 대조는 미수행.",
+      "research_checked_at": "2026-11-30",
+      "plan_research": {
+        "checked_at": "2026-11-30",
+        "queries": [
+          "NHC Innovation building architecture plan headquarters",
+          "مبنى NHC مخطط الرياض ابتكار"
+        ],
+        "result": "해당 타워의 공개 평면도·배치도 미확보. 다른 NHC 주거 사업 도면은 대상 자료로 사용하지 않음."
+      }
     }
   ],
   "common_models": [
