@@ -9,7 +9,14 @@
       "place_name": "The Headquarters Business Park",
       "address": "Al Kurnaysh Br Rd, Ash Shati, Jeddah 23511",
       "checked_at": "2026-09-29",
-      "note": "Corniche 업무단지 이름·주소 일치"
+      "note": "Corniche 업무단지 이름·주소 일치",
+      "coordinate_strings": [
+        "21.6025492",
+        "39.1083871"
+      ],
+      "coordinate_checked_at": "2026-12-03",
+      "pin_source": "등록된 CID의 Google Maps 장소 응답에서 장소 ID·이름·주소와 핀을 대조.",
+      "feature_id": "0x15c3dbabb0e53c41:0xf11d981517c55a1f"
     },
     "J02": {
       "status": "matched",
@@ -18,7 +25,14 @@
       "place_name": "King's Road Tower",
       "address": "King Abdul Aziz Rd, Ash Shati, Jeddah 23412",
       "checked_at": "2026-09-29",
-      "note": "건물 자체 타워 항목, 입주 업체 디렉터리와 구분"
+      "note": "건물 자체 타워 항목, 입주 업체 디렉터리와 구분",
+      "coordinate_strings": [
+        "21.5590331",
+        "39.1248537"
+      ],
+      "coordinate_checked_at": "2026-12-03",
+      "pin_source": "등록된 CID의 Google Maps 장소 응답에서 장소 ID·이름·주소와 핀을 대조.",
+      "feature_id": "0x15c3dacdc651f5f1:0xdf90d12c3943aaf2"
     },
     "J03": {
       "status": "matched",
@@ -27,7 +41,14 @@
       "place_name": "Golden Tower",
       "address": "Al Khalifah Al Mahdi, Ash Shati, Jeddah 23612",
       "checked_at": "2026-09-29",
-      "note": "North Corniche Golden Tower 건물 항목 일치"
+      "note": "North Corniche Golden Tower 건물 항목 일치",
+      "coordinate_strings": [
+        "21.6348111",
+        "39.1047192"
+      ],
+      "coordinate_checked_at": "2026-12-03",
+      "pin_source": "등록된 CID의 Google Maps 장소 응답에서 장소 ID·이름·주소와 핀을 대조.",
+      "feature_id": "0x15c3dbd0df177c19:0x26364291b3263390"
     },
     "J04": {
       "status": "matched",
@@ -36,7 +57,14 @@
       "place_name": "Al Jawharah",
       "address": "Said Ibn Amir, Ash Shati, Jeddah 23415",
       "checked_at": "2026-09-29",
-      "note": "Al Jawharah 건물 항목·Corniche 위치 일치"
+      "note": "Al Jawharah 건물 항목·Corniche 위치 일치",
+      "coordinate_strings": [
+        "21.5778281",
+        "39.110157"
+      ],
+      "coordinate_checked_at": "2026-12-03",
+      "pin_source": "등록된 CID의 Google Maps 장소 응답에서 장소 ID·이름·주소와 핀을 대조.",
+      "feature_id": "0x15c3db21b4d46341:0xe12c1a3aa24a4a36"
     },
     "J05": {
       "status": "matched",
@@ -45,7 +73,15 @@
       "place_name": "Shangri-La Jeddah",
       "address": "Burj Assila, Al Kurnaysh Br Rd, Ash Shati, Jeddah 23611",
       "checked_at": "2026-09-29",
-      "note": "주소에 Burj Assila 명시; 후보에 포함된 Shangri-La 호텔 항목"
+      "note": "주소에 Burj Assila 명시; 후보에 포함된 Shangri-La 호텔 항목",
+      "coordinate_strings": [
+        "21.6229341",
+        "39.1079224"
+      ],
+      "coordinate_checked_at": "2026-12-03",
+      "pin_source": "등록된 CID의 Google Maps 장소 응답에서 장소 ID·이름·주소와 핀을 대조.",
+      "feature_id": "0x15c3dbcbde638bc7:0xbbe1c12c3fb7a2c8",
+      "coordinate_label": "타워 내 Shangri-La 장소 핀"
     },
     "J06": {
       "status": "matched",
@@ -54,7 +90,14 @@
       "place_name": "Saudi National Bank (SNB) - HQ",
       "address": "Al-Baghdadiyah Al-Gharbiyah, Jeddah 22233",
       "checked_at": "2026-09-29",
-      "note": "옛 항구권 핀 및 큰 삼각 내부 개구부 사진 대조; 다른 NCB 영업지점 제외"
+      "note": "옛 항구권 핀 및 큰 삼각 내부 개구부 사진 대조; 다른 NCB 영업지점 제외",
+      "coordinate_strings": [
+        "21.4881875",
+        "39.1821875"
+      ],
+      "coordinate_checked_at": "2026-12-03",
+      "pin_source": "등록된 CID의 Google Maps 장소 응답에서 장소 ID·이름·주소와 핀을 대조.",
+      "feature_id": "0x15c3cf11bccfee1d:0x1ecd5a597a7a19e0"
     },
     "J07": {
       "status": "matched",
@@ -63,7 +106,14 @@
       "place_name": "The Islamic Development Bank",
       "address": "8111 King Khalid Road, Jeddah 22332",
       "checked_at": "2026-09-29",
-      "note": "공식 본사 도로와 주소 일치"
+      "note": "공식 본사 도로와 주소 일치",
+      "coordinate_strings": [
+        "21.4758394",
+        "39.2028102"
+      ],
+      "coordinate_checked_at": "2026-12-03",
+      "pin_source": "등록된 CID의 Google Maps 장소 응답에서 장소 ID·이름·주소와 핀을 대조.",
+      "feature_id": "0x15c3cee769db0f39:0xbb26f443728305bb"
     },
     "J08": {
       "status": "matched",
@@ -72,7 +122,14 @@
       "place_name": "Jeddah Superdome",
       "address": "Al-Madinah Al-Munawarah Rd, Jeddah 23735",
       "checked_at": "2026-09-29",
-      "note": "북부 공항권 전시시설 이름과 위치 일치"
+      "note": "북부 공항권 전시시설 이름과 위치 일치",
+      "coordinate_strings": [
+        "21.7490037",
+        "39.1516112"
+      ],
+      "coordinate_checked_at": "2026-12-03",
+      "pin_source": "등록된 CID의 Google Maps 장소 응답에서 장소 ID·이름·주소와 핀을 대조.",
+      "feature_id": "0x15c3d9d05bff80d9:0x99bf87a56146dc67"
     },
     "J09": {
       "status": "matched",
@@ -81,15 +138,38 @@
       "place_name": "King Saud Grand Mosque",
       "address": "Al-Madinah Al-Munawarah Rd, Al Sharafeyah, Jeddah",
       "checked_at": "2026-09-29",
-      "note": "Al Sharafeyah 대모스크 이름·지역 일치"
+      "note": "Al Sharafeyah 대모스크 이름·지역 일치",
+      "coordinate_strings": [
+        "21.5219443",
+        "39.182808"
+      ],
+      "coordinate_checked_at": "2026-12-03",
+      "pin_source": "등록된 CID의 Google Maps 장소 응답에서 장소 ID·이름·주소와 핀을 대조.",
+      "feature_id": "0x15c3cfc6fd6387d1:0xc5cd1f8dc0f62b4f"
     },
     "J10": {
-      "status": "unresolved",
-      "note": "Al Ruwais 검색 결과 Masjid Al Faroosa는 미나레트·돔 구성이 조사 사진과 달라 제외. Mosqpedia에 좌표만 있고 해당 핀에서 장소 고유 항목 미확인.",
-      "checked_at": "2026-09-29",
+      "status": "coordinate_matched",
+      "url": "https://www.google.com/maps/search/?api=1&query=21.4973754%2C39.1701107",
+      "coordinate_strings": [
+        "21.4973754",
+        "39.1701107"
+      ],
+      "place_name": "Al-Ruwais Mosque / Al-Farsi Mosque",
+      "coordinate_label": "OpenStreetMap 장소 핀",
+      "checked_at": "2026-12-03",
+      "note": "OpenStreetMap의 Al Ruwais 모스크 노드 608074517을 기존 모델링 검수에서 위성 영상과 대조했다. 돔·미나레트의 배치가 조사 외관과 일치한다.",
       "sources": [
+        "https://www.openstreetmap.org/node/608074517",
         "https://mosqpedia.org/masajid/al-ruwais-mosque/"
-      ]
+      ],
+      "previous_record": {
+        "status": "unresolved",
+        "note": "Al Ruwais 검색 결과 Masjid Al Faroosa는 미나레트·돔 구성이 조사 사진과 달라 제외. Mosqpedia에 좌표만 있고 해당 핀에서 장소 고유 항목 미확인.",
+        "checked_at": "2026-09-29",
+        "sources": [
+          "https://mosqpedia.org/masajid/al-ruwais-mosque/"
+        ]
+      }
     },
     "J13": {
       "status": "matched",
@@ -98,16 +178,29 @@
       "place_name": "Bayt Al-Sharbatly",
       "address": "Al-Matthaf Ln, Al Balad District, Jeddah 22236",
       "checked_at": "2026-09-29",
-      "note": "Al Balad 주택 항목 일치"
+      "note": "Al Balad 주택 항목 일치",
+      "coordinate_strings": [
+        "21.4890382",
+        "39.1871094"
+      ],
+      "coordinate_checked_at": "2026-12-03",
+      "pin_source": "등록된 CID의 Google Maps 장소 응답에서 장소 ID·이름·주소와 핀을 대조.",
+      "feature_id": "0x15c3cf565d4cdd87:0x5e226d899eb345d9"
     },
     "J14": {
-      "status": "matched",
-      "url": "https://www.google.com/maps?cid=10855418278935279621",
-      "cid": "10855418278935279621",
-      "place_name": "Khuzam Palace",
-      "address": "Qasr Khouzam, Al-Nazlah Al-Yamaniyah, Jeddah 22333",
-      "checked_at": "2026-09-29",
-      "note": "궁전명·Al Nazlah 지역 일치"
+      "status": "coordinate_matched",
+      "url": "https://www.google.com/maps/search/?api=1&query=21.480743%2C39.207244",
+      "place_name": "Khuzam Palace Gate",
+      "coordinate_strings": [
+        "21.480743",
+        "39.207244"
+      ],
+      "coordinate_label": "북쪽 대문 참고 지점",
+      "checked_at": "2026-11-05",
+      "sources": [
+        "https://destinationksa.com/en/go-off-the-tourist-trail/"
+      ],
+      "note": "공개 안내 자료의 대문 위치를 위성사진의 쌍탑·원형 시설 배치와 대조한 참고 좌표. 납품 정밀 좌표 미확인."
     },
     "J15": {
       "status": "matched",
@@ -158,13 +251,32 @@
       "pin_source": "실제 Google Maps 장소 항목의 !3d!4d. 위키 도분초 변환 좌표와 구분."
     },
     "J18": {
-      "status": "matched",
-      "url": "https://www.google.com/maps?cid=14929048901555226350",
-      "cid": "14929048901555226350",
-      "place_name": "AL FALAK ROUNDABOUT, JEDDAH",
-      "address": "Al Faisaliyyah, Jeddah 23445",
-      "checked_at": "2026-09-29",
-      "note": "Al Falak 조형물 사진과 이름 대조. 2020 교량 옆 이전 보도와 구분; 납품 정밀 핀 검증 아님"
+      "status": "coordinate_matched",
+      "url": "https://www.google.com/maps/search/?api=1&query=21.584277%2C39.177445",
+      "coordinate_strings": [
+        "21.584277",
+        "39.177445"
+      ],
+      "coordinate_label": "위성영상상 원형 받침 중심",
+      "place_name": "Cosmos / Al-Falak Sculpture",
+      "checked_at": "2026-12-03",
+      "pin_source": "Esri World Imagery 확대 수준 19의 영상에서 원형 받침 중심을 WGS84로 읽은 위치 확인용 좌표.",
+      "imagery_date": "2026-02-06",
+      "sources": [
+        "https://www.arcgis.com/apps/mapviewer/index.html?basemapUrl=https%3A%2F%2Fservices.arcgisonline.com%2FArcGIS%2Frest%2Fservices%2FWorld_Imagery%2FMapServer&center=39.177445%2C21.584277&level=19",
+        "https://susieofarabia.wordpress.com/2022/03/29/jeddah-sculptures-moved/",
+        "https://albiladdaily.com/2019/02/08/شبكة-طرق-وجسور-وأنفاق-لتسهيل-الحركة-الم/"
+      ],
+      "note": "2026년 2월 6일자 Esri 위성영상에서 Sari Street × King Fahd Road 교차로 남동쪽, 고가도로와 진입로 사이 녹지에 있는 검은 원형 받침과 은색 곡선 프레임을 확인했다. 이전 후 현장 사진의 조형물 형태와 교량 배치가 일치하고, 교량 남동쪽으로 옮긴다는 당시 보도와도 일치한다.",
+      "previous_record": {
+        "status": "matched",
+        "url": "https://www.google.com/maps?cid=14929048901555226350",
+        "cid": "14929048901555226350",
+        "place_name": "AL FALAK ROUNDABOUT, JEDDAH",
+        "address": "Al Faisaliyyah, Jeddah 23445",
+        "checked_at": "2026-09-29",
+        "note": "Al Falak 조형물 사진과 이름 대조. 2020 교량 옆 이전 보도와 구분; 납품 정밀 핀 검증 아님"
+      }
     },
     "J19": {
       "status": "matched",
@@ -224,9 +336,28 @@
       }
     },
     "J22": {
-      "status": "unresolved",
-      "note": "The Fist 검색이 다른 작품 Shahada al-Tawhid로 자동 연결됨. 오연결 제외.",
-      "checked_at": "2026-09-29"
+      "status": "coordinate_matched",
+      "url": "https://www.google.com/maps/search/?api=1&query=21.584214%2C39.143662",
+      "coordinate_strings": [
+        "21.584214",
+        "39.143662"
+      ],
+      "coordinate_label": "위성영상상 조형물 중심",
+      "place_name": "The Fist",
+      "checked_at": "2026-12-03",
+      "pin_source": "Esri World Imagery 확대 수준 19에서 원형 교통섬 안의 조형물 중심을 WGS84로 읽은 위치 확인용 좌표.",
+      "imagery_date": "2026-01-25",
+      "note": "작품 카탈로그의 Fist Roundabout과 아랍어 지도에서 찾은 دوار القبضة가 Prince Sultan Road의 같은 교통섬을 가리킨다. 2026년 1월 25일자 Esri 위성영상에서 원형 녹지 안의 구조물과 그림자를 대조해 설치점을 확인했다.",
+      "sources": [
+        "https://sculpturesofjeddah.com/sculptures/detail/the-fist",
+        "https://www.waze.com/ar/live-map/directions/sa/mkh-almkrmh/jdh/dwar-alqbdhh?to=place.ChIJS9LxWY_awxUR3iJW1zrddaE",
+        "https://www.arcgis.com/apps/mapviewer/index.html?basemapUrl=https%3A%2F%2Fservices.arcgisonline.com%2FArcGIS%2Frest%2Fservices%2FWorld_Imagery%2FMapServer&center=39.143662%2C21.584214&level=19"
+      ],
+      "previous_record": {
+        "status": "unresolved",
+        "note": "The Fist 검색이 다른 작품 Shahada al-Tawhid로 자동 연결됨. 오연결 제외.",
+        "checked_at": "2026-09-29"
+      }
     },
     "J23": {
       "status": "unresolved",
@@ -261,7 +392,14 @@
       "place_name": "SAB Tower – Head Office",
       "address": "2338 King Fahd Branch Rd, Al Yasmin, Riyadh 13325",
       "checked_at": "2026-09-29",
-      "note": "SAB 신본사 타워 이름·Al Yasmin 공식 주소 일치; 지점 제외"
+      "note": "SAB 신본사 타워 이름·Al Yasmin 공식 주소 일치; 지점 제외",
+      "coordinate_strings": [
+        "24.8222997",
+        "46.6175648"
+      ],
+      "coordinate_checked_at": "2026-12-03",
+      "pin_source": "등록된 CID의 Google Maps 장소 응답에서 장소 ID·이름·주소와 핀을 대조.",
+      "feature_id": "0x3e2ee5198ab7ad23:0x505a37c3184ddd31"
     },
     "N02": {
       "status": "matched",
@@ -270,7 +408,14 @@
       "place_name": "Burj Tamkeen",
       "address": "Olaya St, Riyadh 13325",
       "checked_at": "2026-09-29",
-      "note": "Burj Tamkeen 선택; Aramex·Regus 입주업체 제외"
+      "note": "Burj Tamkeen 선택; Aramex·Regus 입주업체 제외",
+      "coordinate_strings": [
+        "24.8215986",
+        "46.619717"
+      ],
+      "coordinate_checked_at": "2026-12-03",
+      "pin_source": "등록된 CID의 Google Maps 장소 응답에서 장소 ID·이름·주소와 핀을 대조.",
+      "feature_id": "0x3e2ee58ac5e0d2f9:0xa3dc153d0897be45"
     },
     "N03": {
       "status": "matched",
@@ -279,7 +424,14 @@
       "place_name": "Burj Rafal",
       "address": "King Fahd Rd, Sahafah, Riyadh",
       "checked_at": "2026-09-29",
-      "note": "Burj Rafal 건물 선택; JW Marriott 호텔별칭과 구분"
+      "note": "Burj Rafal 건물 선택; JW Marriott 호텔별칭과 구분",
+      "coordinate_strings": [
+        "24.7926347",
+        "46.6323789"
+      ],
+      "coordinate_checked_at": "2026-12-03",
+      "pin_source": "등록된 CID의 Google Maps 장소 응답에서 장소 ID·이름·주소와 핀을 대조.",
+      "feature_id": "0x3e2ee3f7dc4d2703:0xc138e62dc5ba6ae5"
     },
     "N04": {
       "status": "matched",
@@ -288,7 +440,14 @@
       "place_name": "Ascott Rafal Riyadh",
       "address": "7706 Olaya St, As Sahafah, Riyadh 13321",
       "checked_at": "2026-09-29",
-      "note": "Ascott Rafal 숙박시설 주소 확인; Burj Rafal과 다른 위치"
+      "note": "Ascott Rafal 숙박시설 주소 확인; Burj Rafal과 다른 위치",
+      "coordinate_strings": [
+        "24.808882",
+        "46.626548"
+      ],
+      "coordinate_checked_at": "2026-12-03",
+      "pin_source": "등록된 CID의 Google Maps 장소 응답에서 장소 ID·이름·주소와 핀을 대조.",
+      "feature_id": "0x3e2ee47b935e4fef:0x7f091d62f5547a7d"
     },
     "N05": {
       "status": "matched",
@@ -297,7 +456,14 @@
       "place_name": "Al Nakhlah Tower",
       "address": "3026 Prince Mohammed Ibn Salman Ibn Abdulaziz Rd, As Sahafah, Riyadh 13315",
       "checked_at": "2026-09-29",
-      "note": "Al Nakhlah 타워 일치; 기존 조사에도 King Fahd Road와 CTBUH 도로명 병기 기록"
+      "note": "Al Nakhlah 타워 일치; 기존 조사에도 King Fahd Road와 CTBUH 도로명 병기 기록",
+      "coordinate_strings": [
+        "24.7786126",
+        "46.6404931"
+      ],
+      "coordinate_checked_at": "2026-12-03",
+      "pin_source": "등록된 CID의 Google Maps 장소 응답에서 장소 ID·이름·주소와 핀을 대조.",
+      "feature_id": "0x3e2ee3051618dbbf:0xc4f510502643fac6"
     },
     "N06": {
       "status": "matched",
@@ -306,12 +472,35 @@
       "place_name": "مصرف الراجحي | alrajhi bank",
       "address": "King Fahd Branch Rd, Al Muruj, Riyadh 12263",
       "checked_at": "2026-09-29",
-      "note": "본사 아랍어 표기·수직 석재코어 사진 일치; 은행 지점과 구분"
+      "note": "본사 아랍어 표기·수직 석재코어 사진 일치; 은행 지점과 구분",
+      "coordinate_strings": [
+        "24.7501875",
+        "46.6534375"
+      ],
+      "coordinate_checked_at": "2026-12-03",
+      "pin_source": "등록된 CID의 Google Maps 장소 응답에서 장소 ID·이름·주소와 핀을 대조.",
+      "feature_id": "0x3e2ee2bdce7f6e45:0x2c54683f7a107fc4"
     },
     "N07": {
-      "status": "unresolved",
-      "note": "검색이 Elegance Tower Heliport로 연결됨. 건물 자체와 다른 시설 항목이므로 미채택.",
-      "checked_at": "2026-09-29"
+      "status": "coordinate_matched",
+      "url": "https://www.google.com/maps/search/?api=1&query=24.75795556%2C46.65103333",
+      "coordinate_strings": [
+        "24.75795556",
+        "46.65103333"
+      ],
+      "place_name": "Elegance Tower",
+      "coordinate_label": "자산 보고서 위치",
+      "checked_at": "2026-12-03",
+      "note": "Alkhabeer REIT 2024 연차보고서의 Elegance Tower(Al Muruj, King Fahad Street) 좌표 24°45′28.64″N, 46°39′3.72″E를 십진도로 변환. 자산 평가 보고서의 동일 건물·필지 위치와 대조했다.",
+      "sources": [
+        "https://static.mubasher.info/File.Mix_Announcement_File/12D6A8F4-8058-4ECF-9A90-8C215179554E.pdf#page=34",
+        "https://www.alkhabeer.com/wp-content/uploads/2024/01/V230275-Alkhabeer-Capital-Elagence-Tower-Riyadh-English-Report.pdf#page=13"
+      ],
+      "previous_record": {
+        "status": "unresolved",
+        "note": "검색이 Elegance Tower Heliport로 연결됨. 건물 자체와 다른 시설 항목이므로 미채택.",
+        "checked_at": "2026-09-29"
+      }
     },
     "N10": {
       "status": "matched",
@@ -320,7 +509,14 @@
       "place_name": "Moon Tower",
       "address": "Al Hadrawi, Ar Rahmaniyyah, Riyadh 12341",
       "checked_at": "2026-09-29",
-      "note": "Moon Tower 건물 항목·Ar Rahmaniyyah 일치"
+      "note": "Moon Tower 건물 항목·Ar Rahmaniyyah 일치",
+      "coordinate_strings": [
+        "24.7189568",
+        "46.6676672"
+      ],
+      "coordinate_checked_at": "2026-12-03",
+      "pin_source": "등록된 CID의 Google Maps 장소 응답에서 장소 ID·이름·주소와 핀을 대조.",
+      "feature_id": "0x3e2f1d34641d5d2d:0x66945c2e0044bebf"
     },
     "N11": {
       "status": "matched",
@@ -329,7 +525,14 @@
       "place_name": "THE OVAL",
       "address": "King Fahd Branch Rd, Ar Rahmaniyyah, Riyadh 12341",
       "checked_at": "2026-09-29",
-      "note": "The Oval 건물 항목·King Fahd Road 일치"
+      "note": "The Oval 건물 항목·King Fahd Road 일치",
+      "coordinate_strings": [
+        "24.7152982",
+        "46.6698004"
+      ],
+      "coordinate_checked_at": "2026-12-03",
+      "pin_source": "등록된 CID의 Google Maps 장소 응답에서 장소 ID·이름·주소와 핀을 대조.",
+      "feature_id": "0x3e2f1d9dc40bfcc5:0xfdaa8095dcbab490"
     },
     "N12": {
       "status": "matched",
@@ -338,7 +541,14 @@
       "place_name": "Damac Towers",
       "address": "King Fahd Rd, Al Olaya, Riyadh 12333",
       "checked_at": "2026-09-29",
-      "note": "Damac Towers 주거건물 선택; DAMAC Sales Office 제외"
+      "note": "Damac Towers 주거건물 선택; DAMAC Sales Office 제외",
+      "coordinate_strings": [
+        "24.709552",
+        "46.6724147"
+      ],
+      "coordinate_checked_at": "2026-12-03",
+      "pin_source": "등록된 CID의 Google Maps 장소 응답에서 장소 ID·이름·주소와 핀을 대조.",
+      "feature_id": "0x3e2f03a011a06013:0x5d1c08ece0edd16e"
     },
     "N13": {
       "status": "matched",
@@ -347,7 +557,14 @@
       "place_name": "Hilton Riyadh Olaya",
       "address": "8508 King Fahd Branch Rd, Al Olaya, Riyadh 12333",
       "checked_at": "2026-09-29",
-      "note": "Hilton Riyadh Olaya 확인; 다른 Hilton 지점 제외"
+      "note": "Hilton Riyadh Olaya 확인; 다른 Hilton 지점 제외",
+      "coordinate_strings": [
+        "24.7103864",
+        "46.6723424"
+      ],
+      "coordinate_checked_at": "2026-12-03",
+      "pin_source": "등록된 CID의 Google Maps 장소 응답에서 장소 ID·이름·주소와 핀을 대조.",
+      "feature_id": "0x3e2f02d366c5520d:0xb7560b657500d08d"
     },
     "N14": {
       "status": "matched",
@@ -357,7 +574,14 @@
       "address": "King Fahd Branch Rd, Al Olaya, Riyadh 12214",
       "checked_at": "2026-09-29",
       "note": "1·2 타워 중 Princess Al Anoud Tower를 대표 링크로 사용; 인접 Tower 2 별도 항목 존재, 동부 동명 장소 제외",
-      "secondary_place_id": "ChIJmbfz-7UDLz4RWT1j_rQjEu0"
+      "secondary_place_id": "ChIJmbfz-7UDLz4RWT1j_rQjEu0",
+      "coordinate_strings": [
+        "24.7066234",
+        "46.6755998"
+      ],
+      "coordinate_checked_at": "2026-10-15",
+      "pin_source": "동일 CID 13680652004948439945의 !3d!4d 핀. 두 타워 위성 탑뷰와 대조한 모델링 기록.",
+      "coordinate_label": "두 타워의 대표 장소 핀"
     },
     "N16": {
       "status": "matched",
@@ -366,7 +590,14 @@
       "place_name": "Olaya Towers",
       "address": "Olaya St, Al Olaya, Riyadh 12213",
       "checked_at": "2026-09-29",
-      "note": "Olaya Towers 단지 항목; 인접 Hyatt 및 Servcorp 입주사 제외"
+      "note": "Olaya Towers 단지 항목; 인접 Hyatt 및 Servcorp 입주사 제외",
+      "coordinate_strings": [
+        "24.6968848",
+        "46.6828681"
+      ],
+      "coordinate_checked_at": "2026-12-03",
+      "pin_source": "등록된 CID의 Google Maps 장소 응답에서 장소 ID·이름·주소와 핀을 대조.",
+      "feature_id": "0x3e2f032c7ecc672b:0x5cce2d7621d06915"
     },
     "N17": {
       "status": "matched",
@@ -375,7 +606,14 @@
       "place_name": "Narcissus Hotel Riyadh",
       "address": "Olaya St, Al Olaya, Riyadh 12212",
       "checked_at": "2026-09-29",
-      "note": "공식 Narcissus Riyadh 호텔명·Olaya 주소 일치"
+      "note": "공식 Narcissus Riyadh 호텔명·Olaya 주소 일치",
+      "coordinate_strings": [
+        "24.6956749",
+        "46.6836215"
+      ],
+      "coordinate_checked_at": "2026-12-03",
+      "pin_source": "등록된 CID의 Google Maps 장소 응답에서 장소 ID·이름·주소와 핀을 대조.",
+      "feature_id": "0x3e2f033bc3fba997:0xfd1e84a9bb80fcc5"
     },
     "N18": {
       "status": "matched",
@@ -384,15 +622,47 @@
       "place_name": "Hamad Tower",
       "address": "King Fahd Branch Rd, Al Olaya, Riyadh",
       "checked_at": "2026-09-29",
-      "note": "Hamad Tower 건물 항목·Al Faisaliah 인근 소재지 일치"
+      "note": "Hamad Tower 건물 항목·Al Faisaliah 인근 소재지 일치",
+      "coordinate_strings": [
+        "24.6919472",
+        "46.6826688"
+      ],
+      "coordinate_checked_at": "2026-12-03",
+      "pin_source": "등록된 CID의 Google Maps 장소 응답에서 장소 ID·이름·주소와 핀을 대조.",
+      "feature_id": "0x3e2f03816e57f521:0x9bb82f20e03be9e9"
     },
     "N19": {
-      "status": "unresolved",
-      "place_name": "King Faisal Center for Research and Islamic Studies",
-      "address": "No. 38, Al Olaya, Riyadh 12212",
-      "checked_at": "2026-09-29",
-      "note": "재단 단지 연구센터 명칭 항목. 본부 건물의 개별 장소 항목인지 추가 확인 필요",
-      "candidate_url": "https://www.google.com/maps?cid=18434136159728422736"
+      "status": "coordinate_matched",
+      "url": "https://www.google.com/maps/search/?api=1&query=24.690952%2C46.683542",
+      "coordinate_strings": [
+        "24.690952",
+        "46.683542"
+      ],
+      "coordinate_label": "본부 두 타워 사이",
+      "place_name": "King Faisal Foundation Headquarters",
+      "address": "King Fahd Rd, Al Olaya, Riyadh",
+      "checked_at": "2026-12-03",
+      "pin_source": "Esri World Imagery 확대 수준 19에서 서로 마주 보는 삼각형 타워 지붕 사이를 WGS84 대표점으로 기록.",
+      "imagery_date": "2025-12-08",
+      "note": "주신 Google 지도 단축 링크는 같은 단지의 연구센터 핀으로 연결된다. 본부는 연구센터 핀에서 약 120m 서쪽의 두 타워이며 CSBE 도판과 리야드 왕립위원회 건축 기록을 위성영상에 대조했다.",
+      "sources": [
+        "https://www.csbe.org/riyadh-architecture-in-one-hundred-years-1",
+        "https://www.rcrc.gov.sa/wp-content/uploads/2019/10/Riyadh.English.pdf#page=120",
+        "https://www.arcgis.com/apps/mapviewer/index.html?basemapUrl=https%3A%2F%2Fservices.arcgisonline.com%2FArcGIS%2Frest%2Fservices%2FWorld_Imagery%2FMapServer&center=46.683542%2C24.690952&level=19"
+      ],
+      "previous_record": {
+        "status": "unresolved",
+        "place_name": "King Faisal Center for Research and Islamic Studies",
+        "address": "No. 38, Al Olaya, Riyadh 12212",
+        "checked_at": "2026-09-29",
+        "note": "재단 단지 연구센터 명칭 항목. 본부 건물의 개별 장소 항목인지 추가 확인 필요",
+        "candidate_url": "https://www.google.com/maps?cid=18434136159728422736",
+        "user_supplied_url": "https://maps.app.goo.gl/nbUXqbbJkE8Kv7v99",
+        "coordinate_strings": [
+          "24.6910936",
+          "46.684715"
+        ]
+      }
     },
     "N20": {
       "status": "matched",
@@ -401,7 +671,14 @@
       "place_name": "Ministry of Interior",
       "address": "King Fahd Rd, Al Olaya, Riyadh 12611",
       "checked_at": "2026-09-29",
-      "note": "역피라미드 본부 사진 확인; 북부 Al Muruj의 동명 청사 제외"
+      "note": "역피라미드 본부 사진 확인; 북부 Al Muruj의 동명 청사 제외",
+      "coordinate_strings": [
+        "24.6698421",
+        "46.6954045"
+      ],
+      "coordinate_checked_at": "2026-12-03",
+      "pin_source": "등록된 CID의 Google Maps 장소 응답에서 장소 ID·이름·주소와 핀을 대조.",
+      "feature_id": "0x3e2f049bf3343205:0x542df7df1dbb11e2"
     },
     "N22": {
       "status": "matched",
@@ -410,7 +687,14 @@
       "place_name": "Riyadh TV Tower",
       "address": "Al Wisham, Riyadh 12735",
       "checked_at": "2026-09-29",
-      "note": "방송탑 자체 항목과 Al Wisham 소재지 일치"
+      "note": "방송탑 자체 항목과 Al Wisham 소재지 일치",
+      "coordinate_strings": [
+        "24.643333",
+        "46.695833"
+      ],
+      "coordinate_checked_at": "2026-12-03",
+      "pin_source": "등록된 CID의 Google Maps 장소 응답에서 장소 ID·이름·주소와 핀을 대조.",
+      "feature_id": "0x3e2f04e41540b561:0x54029911492b8872"
     },
     "N23": {
       "status": "matched",
@@ -419,7 +703,14 @@
       "place_name": "리야드 워터 타워",
       "address": "8466 King Saud Rd, Al Futah, Riyadh 12632",
       "checked_at": "2026-09-29",
-      "note": "워터타워 자체 항목과 Al Futah 소재지 일치"
+      "note": "워터타워 자체 항목과 Al Futah 소재지 일치",
+      "coordinate_strings": [
+        "24.6452087",
+        "46.7123713"
+      ],
+      "coordinate_checked_at": "2026-12-03",
+      "pin_source": "등록된 CID의 Google Maps 장소 응답에서 장소 ID·이름·주소와 핀을 대조.",
+      "feature_id": "0x3e2f0454f06e042d:0x45fafa465652c52f"
     },
     "N24": {
       "status": "matched",
@@ -428,7 +719,14 @@
       "place_name": "Ministry of Foreign Affairs Central office.",
       "address": "Al Washm St, An Namudhajiyah, Riyadh 12735",
       "checked_at": "2026-09-29",
-      "note": "Henning Larsen 본청 외형 사진 대조; 북부 사무소·문서인증센터 제외"
+      "note": "Henning Larsen 본청 외형 사진 대조; 북부 사무소·문서인증센터 제외",
+      "coordinate_strings": [
+        "24.6490832",
+        "46.6924772"
+      ],
+      "coordinate_checked_at": "2026-12-03",
+      "pin_source": "등록된 CID의 Google Maps 장소 응답에서 장소 ID·이름·주소와 핀을 대조.",
+      "feature_id": "0x3e2f04e910a599df:0xd85538318a0150a1"
     },
     "N25": {
       "status": "coordinate_matched",
@@ -466,7 +764,14 @@
       "place_name": "Mosque Imam Turki Bin Abdullah",
       "address": "Ad Dirah, Riyadh 12634",
       "checked_at": "2026-09-29",
-      "note": "구도심 Imam Turki 대모스크 이름과 지역 일치"
+      "note": "구도심 Imam Turki 대모스크 이름과 지역 일치",
+      "coordinate_strings": [
+        "24.6307815",
+        "46.710699"
+      ],
+      "coordinate_checked_at": "2026-12-03",
+      "pin_source": "등록된 CID의 Google Maps 장소 응답에서 장소 ID·이름·주소와 핀을 대조.",
+      "feature_id": "0x3e2f05a70a020631:0x3cbd9983ebf3175d"
     },
     "N27": {
       "status": "matched",
@@ -475,7 +780,14 @@
       "place_name": "Riyadh General Court",
       "address": "7514 Al Qadi Al Ashili, Riyadh 12654",
       "checked_at": "2026-09-29",
-      "note": "구도심 일반법원 석재 매스·중앙 수직 개구부 사진 대조; 형사법원과 집행법원 제외"
+      "note": "구도심 일반법원 석재 매스·중앙 수직 개구부 사진 대조; 형사법원과 집행법원 제외",
+      "coordinate_strings": [
+        "24.6260466",
+        "46.7130263"
+      ],
+      "coordinate_checked_at": "2026-12-03",
+      "pin_source": "등록된 CID의 Google Maps 장소 응답에서 장소 ID·이름·주소와 핀을 대조.",
+      "feature_id": "0x3e2f05824063f983:0xfab229e84f50ff86"
     },
     "N30": {
       "status": "matched",
@@ -611,6 +923,7 @@
     },
     "N38": {
       "status": "coordinate_matched",
+      "coordinate_label": "교차로 기준점",
       "url": "https://www.google.com/maps/search/?api=1&query=24.7044444%2C46.6228056",
       "coordinate_strings": [
         "24.7044444",

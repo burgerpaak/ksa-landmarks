@@ -671,8 +671,8 @@
       "landmark_type": "infra",
       "visual_character": "담맘 공항의 여객터미널. 공항 모스크와 별도 건물.",
       "overview": "담맘 King Fahd International Airport의 여객터미널이다. 같은 공항 구역의 모스크와는 다른 시설로, 터미널과 탑승동의 범위를 구분해 검토한다.",
-      "evidence": "Google Maps의 King Fahd International Airport 장소 항목과 공항 공식 정보를 대조했다. 지도는 공항 장소 핀이며 터미널 본체의 납품 정밀 좌표는 아니다.",
-      "remaining": "터미널·탑승동 제작 범위와 지도 좌표 확인",
+      "evidence": "Google Maps의 King Fahd International Airport 장소 항목과 공항 공식 정보를 대조했다. 지도는 공항 장소 핀이며 터미널 본체의 납품 정밀 좌표는 아니다. 위치 확인용 좌표는 위성 사진과 OpenStreetMap 건물 경계를 대조한 여객터미널 모델의 배치 기준점이다.",
+      "remaining": "터미널·탑승동 제작 범위와 납품용 정밀 좌표 확인",
       "map_search_url": "https://www.google.com/maps/search/?api=1&query=King+Fahd+International+Airport+terminal+Dammam+Saudi+Arabia",
       "suppress_map": false,
       "image_search_name": "King Fahd International Airport terminal",
@@ -700,7 +700,18 @@
         "checked_at": "2026-11-06",
         "evidence": "Google Maps의 King Fahd International Airport 장소 항목에서 공항명·주소·공식 웹사이트를 확인했다. 공항의 장소 핀이며 터미널 본체의 납품 좌표는 아니다.",
         "source_url": "https://kfia.sa/Contact-Us",
-        "precision_note": "공항 장소 핀. 터미널 본체의 납품 정밀 좌표는 별도 확인."
+        "precision_note": "공항 장소 핀. 터미널 본체의 납품 정밀 좌표는 별도 확인.",
+        "coordinate_reference": {
+          "status": "coordinate_matched",
+          "coordinate_label": "여객터미널 배치 기준점",
+          "coordinate_strings": [
+            "26.46917223",
+            "49.79627383"
+          ],
+          "source_url": "https://www.openstreetmap.org/way/92222677",
+          "coordinate_checked_at": "2026-12-03",
+          "pin_source": "Esri·OSM 대조 모델링 기록의 배치 기준점을 OSM 터미널 건물 경계 안에 확인. 건물 배치의 참고점."
+        }
       },
       "esri_view": {
         "level": 16
@@ -1022,8 +1033,8 @@
       "landmark_type": "complex",
       "visual_character": "돛을 닮은 삼각형 구조물이 수변의 저층 클럽 건물 위로 솟아 있다.",
       "overview": "제다 북부 해안의 요트 클럽과 마리나 시설이다. 클럽 건물과 주변 수변·계류 구역 가운데 어느 범위를 모델링할지 구분해야 한다.",
-      "evidence": "사용자가 돛 형태 건물 위치로 제시한 좌표이며, 위성 지도에서 요트클럽 방파제 일대에 위치한다. 건물 본체와 좌표의 정확한 대응은 추가 확인이 필요하다. 사용자가 대표 렌더링을 실제 외관과 대조했다고 확인했다.",
-      "remaining": "사용자 제안 좌표 · 건물 본체와 정확한 대응 및 제작 범위 확인",
+      "evidence": "사용자가 지정한 좌표를 Esri 위성사진과 대조했다. 핀은 요트클럽의 돛 형태 건물이 있는 지점에 놓인다. 사용자가 대표 렌더링을 실제 외관과 대조했다고 확인했다.",
+      "remaining": "요트클럽 본체·주변 시설 제작 범위와 납품용 정밀 좌표 확인",
       "map_search_url": "https://www.google.com/maps/search/?api=1&query=Jeddah+Yacht+Club+Marina+Saudi+Arabia",
       "suppress_map": false,
       "image_search_name": "Jeddah Yacht Club",
@@ -1043,7 +1054,10 @@
         "coordinate_strings": [
           "21.650655268060454",
           "39.09980282084691"
-        ]
+        ],
+        "coordinate_label": "사용자 지정 핀 · 위성사진 대조",
+        "coordinate_checked_at": "2026-12-03",
+        "pin_source": "저장된 Esri World Imagery의 좌표 픽셀 위치를 요트클럽의 삼각형 지붕과 대조."
       },
       "esri_view": {
         "level": 18
@@ -1155,8 +1169,8 @@
       "landmark_type": "sculpture",
       "visual_character": "위로 갈라져 솟는 두 매스와 중앙 개구부, 접힌 듯한 면이 특징인 조형물.",
       "overview": "Mujassam Watan의 공공미술 프로젝트다. 주최 측은 Tuwaiq 산지와 하늘을 향한 열망에서 착안한 두 조형물로 설명하며, 지역 아카이브는 코바르 Al Sadafah의 작품으로 소개한다.",
-      "evidence": "주최 측의 작품명·두 조형물 구성 설명과 지역 아카이브의 외관·항공사진을 대조했다. 주최 측 본문은 Riyadh로 표시하지만 연결 지도 좌표는 코바르 권역이며, 지역 아카이브도 Al Khobar 주소를 제공한다. 상충한 위치 기록을 남기며 고유 장소 핀·납품 정밀 좌표 검증 완료로 취급하지 않는다. 지도 링크는 주최 측 작품 페이지에 제공된 좌표를 사용한다.",
-      "remaining": "공식 도시 표기와 지도 위치의 상충 해소·고유 장소·두 매스 및 광장 제작 범위 확인. 항공사진 확보, 평면·배치도 미확보.",
+      "evidence": "주최 측 개막 발표와 지역 아카이브, 위성 영상의 두 조형물을 코바르 Al Sadafah의 Ahmed Al Mousa 회전교차로 위치와 대조했다. 기존 공모 페이지의 Riyadh 표기와 달리 개막 자료와 현장 위치는 Al Khobar에 해당한다.",
+      "remaining": "두 매스·광장 제작 범위와 납품용 정밀 좌표 확인. 항공사진 확보, 평면·배치도 미확보.",
       "sources": [
         {
           "title": "주최 측 · 작품 소개",
@@ -1165,22 +1179,42 @@
         {
           "title": "지역 아카이브 · 외관과 항공사진",
           "url": "https://maalemsa.com/en/landmarks/anan-alsama/"
+        },
+        {
+          "title": "주최 측 · 코바르 회전교차로 개막 발표",
+          "url": "https://alfozan.com/press-releases/mw-award-unveils-al-ardhah-square-and-anan-al-samaa-roundabout"
         }
       ],
       "map_search_url": "https://www.google.com/maps/search/?api=1&query=Anan+Alsama+Al+Khobar+Saudi+Arabia",
       "suppress_map": false,
       "image_search_name": "Anan Alsama",
       "map_record": {
-        "status": "coordinate_matched",
-        "url": "https://www.google.com/maps/search/?api=1&query=26.370797%2C50.237821",
+        "status": "matched",
+        "url": "https://maps.app.goo.gl/RmHX5HAy3CyczPeK9",
         "coordinate_strings": [
-          "26.370797",
-          "50.237821"
+          "26.3707571",
+          "50.2380769"
         ],
-        "checked_at": "2026-11-18",
-        "source_url": "https://mwaward.com/projects/anan-alsama/",
-        "evidence": "영문 명칭 검색이 Al Khobar 도시로 연결되어 주최 측 작품 페이지의 지도 좌표로 교체했다. 주최 측 본문의 Riyadh 표기와 지역 아카이브의 Al Khobar 표기가 상충한다. 좌표는 출처의 표기를 그대로 사용했으며 고유 장소 핀·납품 정밀 좌표는 미확인이다.",
-        "precision_note": "주최 측 지도 제공 좌표. 고유 장소 식별 및 납품 정밀 좌표 검증 완료를 뜻하지 않는다."
+        "coordinate_label": "조형물이 있는 회전교차로 핀",
+        "checked_at": "2026-12-03",
+        "place_name": "دوار أحمد الموسى",
+        "feature_id": "0x3e49ef00331d274f:0x26836352be1bb076",
+        "source_url": "https://alfozan.com/press-releases/mw-award-unveils-al-ardhah-square-and-anan-al-samaa-roundabout",
+        "evidence": "주최 측 개막 발표, 지역 아카이브와 모델링 위성 자료를 코바르 회전교차로의 Google Maps 장소 핀과 대조했다.",
+        "precision_note": "회전교차로의 장소 핀. 두 조형물 각각의 설치점과 납품용 정밀 좌표는 별도 확인.",
+        "previous_record": {
+          "status": "coordinate_matched",
+          "url": "https://www.google.com/maps/search/?api=1&query=26.370797%2C50.237821",
+          "coordinate_strings": [
+            "26.370797",
+            "50.237821"
+          ],
+          "suppress_coordinate_display": true,
+          "checked_at": "2026-11-18",
+          "source_url": "https://mwaward.com/projects/anan-alsama/",
+          "evidence": "영문 명칭 검색이 Al Khobar 도시로 연결되어 주최 측 작품 페이지의 지도 좌표로 교체했다. 주최 측 본문의 Riyadh 표기와 지역 아카이브의 Al Khobar 표기가 상충한다. 좌표는 출처의 표기를 그대로 사용했으며 고유 장소 핀·납품 정밀 좌표는 미확인이다.",
+          "precision_note": "주최 측 지도 제공 좌표. 고유 장소 식별 및 납품 정밀 좌표 검증 완료를 뜻하지 않는다."
+        }
       },
       "replacement_of": "J69",
       "replacement_approved_at": "2026-11-16",
@@ -1233,6 +1267,7 @@
           "21.633895",
           "39.102592"
         ],
+        "coordinate_label": "Archnet 위치 기록",
         "checked_at": "2026-11-16",
         "source_url": "https://www.archnet.org/sites/429",
         "evidence": "Archnet 건물 기록의 Directions 링크 좌표를 확인했다.",
@@ -1617,7 +1652,8 @@
             "evidence": "Google 지도에서 동쪽 터미널 명칭·공항 소재를 확인했다.",
             "source_url": "https://www.som.com/projects/king-abdulaziz-international-airport-hajj-terminal/",
             "precision_note": "장소 식별용 지도 핀. 현장 측량·납품 정밀 좌표 검증을 뜻하지 않는다.",
-            "label": "동쪽 지도"
+            "label": "동쪽 지도",
+            "coordinate_label": "동쪽 터미널"
           },
           {
             "status": "matched",
@@ -1632,7 +1668,8 @@
             "evidence": "Google 지도에서 서쪽 터미널 명칭·공항 소재를 확인했다.",
             "source_url": "https://www.som.com/projects/king-abdulaziz-international-airport-hajj-terminal/",
             "precision_note": "장소 식별용 지도 핀. 현장 측량·납품 정밀 좌표 검증을 뜻하지 않는다.",
-            "label": "서쪽 지도"
+            "label": "서쪽 지도",
+            "coordinate_label": "서쪽 터미널"
           }
         ]
       },
@@ -1669,6 +1706,7 @@
           "24.808196",
           "46.625382"
         ],
+        "coordinate_label": "사용자 지정 핀",
         "checked_at": "2026-11-30",
         "note": "사용자 지정 핀. 건물 공식 명칭·현재 본사 여부와 납품 정밀 좌표는 미확정.",
         "provided_coordinates": {

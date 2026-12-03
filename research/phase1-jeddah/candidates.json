@@ -819,39 +819,43 @@
     },
     {
       "id": "J14",
-      "name": "Khuzam Palace",
+      "name": "Khuzam Palace Gate",
       "city": "Jeddah",
       "type": "건축물",
       "area": "Al Nazlah al Yamaniyah",
       "visual_recommendation": "보통",
-      "character": "궁전 본체와 담장이 이루는 저층 단지. 대표 정문은 기존 B38과의 중복 확인 전 모델 범위에서 제외.",
-      "location_and_state_evidence": "Saudipedia 건축 기록",
-      "followup": "이번 신규 후보는 궁전 본체 중심. 대표 정문은 B38 Historical Gate와 형상 대조 전 포함하지 않음. 문서와 JSON의 제작 범위를 일치시킴. 로컬 B38.glb가 존재하고 Jeddah Historical Gate로 등록되어 있으나, 노드명 txt만으로 Khuzam 정문 동일성을 확정할 수 없음.",
+      "character": "두 사각 탑 사이에 큰 아치형 통로가 있고, 양옆으로 낮은 벽체가 이어진다.",
+      "location_and_state_evidence": "공개 안내 자료의 대문 위치와 위성사진 대조",
+      "followup": "대문 사진과 기존 B38 모델을 대조했으며 탑과 아치의 형태에 차이가 있다.",
       "confidence": "partial",
       "coordinates": null,
       "footprint": null,
       "duplicate_check": "기존 카탈로그 명칭·별칭 대조상 동일 대상 미발견; 전체 GLB 형상 대조는 미수행",
       "sources": [
         {
+          "title": "Destination KSA · 대문 위치 참고",
+          "url": "https://destinationksa.com/en/go-off-the-tourist-trail/"
+        },
+        {
           "title": "Saudipedia · Khuzam Palace",
           "url": "https://saudipedia.com/en/khuzam-palace"
         }
       ],
-      "map_search_url": "https://www.google.com/maps/search/?api=1&query=Khuzam%20Palace%20Jeddah%20Saudi%20Arabia",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=21.480743%2C39.207244",
       "review_status": "선정 전",
       "scope_group": "Jeddah",
       "fact_check": {
         "date": "2026-09-23",
         "result": "부분 확인 — 상세 제작 검증 미완료",
-        "checked": "Saudipedia에서 궁전 본체·담장·출입구 구성 확인. 정문 제외 범위 정렬.",
-        "remaining": "궁전 본체 전체 배치·담장 경계, B38 정문 중복·정밀 핀",
+        "checked": "공개 안내 자료의 대문 좌표와 위성사진의 쌍탑·원형 시설 배치를 대조했다.",
+        "remaining": "대문의 정밀 위치와 전체 치수",
         "visual_claim_check": "주요 형태를 출처 본문 또는 사진·도판과 대조",
         "precise_pin_verified": false,
         "model_overlap_verified": false,
         "checked_scope": "general"
       },
-      "decision_note": "정문은 기존 B38 모델과 대조 전 포함 보류",
-      "overview": "Jeddah Al Nazlah al Yamaniyah의 역사 궁전이다. 이번 후보는 궁전 본체와 단지를 대상으로 하며, 기존 Reference의 Khuzam Palace Gate와 범위를 구분한다.",
+      "decision_note": "대문 위치는 공개 자료를 바탕으로 한 참고 좌표다.",
+      "overview": "제다 Al Nazlah al Yamaniyah에 있는 Khuzam Palace 북쪽 대문이다. 모델 범위는 대문이다.",
       "recommendation_review": {
         "date": "2026-09-29",
         "previous": "검토",
@@ -864,16 +868,15 @@
         "criteria": "종합 추천 v1",
         "previous": "검토",
         "result": "검토",
-        "reason": "새 썸네일은 궁전 대문이므로 궁전 본체의 전체 형태를 보강하지 않는다. 기존 B38 정문과의 중복 및 본체·담장 범위를 확인해야 해 검토를 유지한다.",
-        "remaining": "궁전 본체 전체 배치·담장 경계, B38 정문 중복·정밀 핀",
+        "reason": "두 사각 탑과 중앙 아치가 대문의 주요 특징이다. 공개 자료로 위치를 대조했으며 정밀 치수 확인이 필요하다.",
+        "remaining": "대문의 정밀 위치와 전체 치수",
         "scope": "2026-09-30 현재 확보 이미지 전체와 갱신된 조사·지도 식별 기록을 대조한 종합 의견. 공개 리소스 전체량·모든 항목의 최신 현장 상태를 새로 검증한 결과가 아님.",
         "evidence_images": [
-          "research-j14-user-01.png",
-          "research-j14-01.webp"
+          "research-j14-user-01.png"
         ],
-        "map_identification_status": "matched"
+        "map_identification_status": "coordinate_matched"
       },
-      "image_search_name": "Khuzam Palace",
+      "image_search_name": "Khuzam Palace Gate",
       "recommendation_assessment_history": [
         {
           "date": "2026-09-29",
@@ -1261,11 +1264,11 @@
       "name": "Cosmos / Al-Falak Sculpture",
       "city": "Jeddah",
       "type": "조형물",
-      "area": "Sari Street × King Fahd Road · 교량 옆 이전 기록",
+      "area": "Sari Street × King Fahd Road · 고가도로 남동쪽 녹지",
       "visual_recommendation": "보통",
       "character": "금속 곡선과 구체가 천체 궤도를 이루는 구조. 구체 하나인 Globe와 별개 대상이며 빈 공간이 많은 실루엣이다.",
-      "location_and_state_evidence": "이전 관찰 기록 · 최신 핀 미확인",
-      "followup": "시청 발표를 인용한 2020 보도에서 교량 공사에 따른 이전 완료와 교량 옆 위치를 확인. 옛 회전교차로 중심 좌표는 사용하지 않음. 2026 존치·정밀 핀까지 확인한 것은 아님.",
+      "location_and_state_evidence": "이전 후 현장 사진과 2026-02-06 Esri 위성영상 대조",
+      "followup": "원형 받침 중심을 위치 확인용 기준점으로 사용한다. 영상 촬영 시점 이후의 현장 상태와 납품용 좌표는 별도 확인한다.",
       "confidence": "partial",
       "coordinates": null,
       "footprint": null,
@@ -1290,22 +1293,30 @@
         {
           "title": "Sculptures of Jeddah · 작품 소개·Location",
           "url": "http://www.sculpturesofjeddah.com/sculptures/detail/cosmos"
+        },
+        {
+          "title": "Esri World Imagery · 이전 후 설치 지점 (2026-02-06 촬영)",
+          "url": "https://www.arcgis.com/apps/mapviewer/index.html?basemapUrl=https%3A%2F%2Fservices.arcgisonline.com%2FArcGIS%2Frest%2Fservices%2FWorld_Imagery%2FMapServer&center=39.177445%2C21.584277&level=19"
+        },
+        {
+          "title": "Al Bilad · 고가도로 남동쪽 이전 계획",
+          "url": "https://albiladdaily.com/2019/02/08/شبكة-طرق-وجسور-وأنفاق-لتسهيل-الحركة-الم/"
         }
       ],
       "map_search_url": "https://www.google.com/maps/search/?api=1&query=Cosmos%20%2F%20Al-Falak%20Sculpture%20Jeddah%20Saudi%20Arabia",
       "review_status": "선정 전",
       "scope_group": "Jeddah",
       "fact_check": {
-        "date": "2026-10-30",
+        "date": "2026-12-03",
         "result": "부분 확인 — 상세 제작 검증 미완료",
-        "checked": "2020-01-03 보도가 제다 시청의 이전 완료 발표를 인용. Sari Street × King Fahd Road 교량 옆으로 이동한 경위 확인. 2022 촬영자 기록과 구분해 보강.",
-        "remaining": "이전 이후 최근 설치 상태·궤도 부재 깊이와 받침·정밀 핀",
-        "visual_claim_check": "위치 출처와 지도 장소명·사진·도로 또는 공식 설치 구역을 대조. 위성영상·사진의 촬영일, 현재 현장 존치·정밀 치수 검증 완료로 확대하지 않음.",
+        "checked": "2026년 2월 6일자 Esri 위성영상에서 Sari Street × King Fahd Road 교차로 남동쪽, 고가도로와 진입로 사이 녹지에 있는 검은 원형 받침과 은색 곡선 프레임을 확인했다. 이전 후 현장 사진의 조형물 형태와 교량 배치가 일치하고, 교량 남동쪽으로 옮긴다는 당시 보도와도 일치한다.",
+        "remaining": "2026년 2월 이후의 현장 상태, 궤도 부재 깊이와 받침 치수, 납품용 정밀 좌표 확인.",
+        "visual_claim_check": "이전 후 현장 사진과 위성영상에서 곡선 프레임, 받침 및 교량 배치를 대조했다. 위성영상의 촬영 시점까지 확인했다.",
         "precise_pin_verified": false,
         "model_overlap_verified": false,
         "checked_scope": "general"
       },
-      "decision_note": "교량 옆 개별 설치점·최근 현장 상태 확인",
+      "decision_note": "위성영상 촬영 이후 현장 상태·받침 치수 확인",
       "overview": "Jeddah의 천체·궤도 모티브 공공 조형물이다. Al-Falak이라는 이름으로도 불리며, 교량 공사와 관련된 이전 보도가 있어 과거 설치 장소와 구분한다.",
       "recommendation_review": {
         "date": "2026-09-29",
@@ -1315,17 +1326,17 @@
         "basis": "현재 로컬 사진·렌더링 및 기존 조사 기록에 대한 형태 의견; 최신 현장·좌표·치수 검증과 별개"
       },
       "recommendation_assessment": {
-        "date": "2026-09-30",
+        "date": "2026-12-03",
         "criteria": "종합 추천 v1",
         "previous": "검토",
         "result": "검토",
-        "reason": "금속 궤도와 구체의 큰 구조는 사진에서 보인다. 이전을 다룬 자료 이후의 설치 상태와 받침·부재 깊이를 확인할 자료가 부족해 검토를 유지한다.",
-        "remaining": "이전 이후 최근 설치 상태·궤도 부재 깊이와 받침·정밀 핀",
-        "scope": "2026-09-30 현재 확보 이미지 전체와 갱신된 조사·지도 식별 기록을 대조한 종합 의견. 공개 리소스 전체량·모든 항목의 최신 현장 상태를 새로 검증한 결과가 아님.",
+        "reason": "위성영상에서 이전 후 설치 위치를 확인했다. 궤도 부재 깊이와 받침 치수를 확인할 자료가 부족해 검토를 유지한다.",
+        "remaining": "2026년 2월 이후의 현장 상태, 궤도 부재 깊이와 받침 치수, 납품용 정밀 좌표 확인.",
+        "scope": "이전 후 설치 위치와 외관을 대조한 결과. 제작 치수·납품용 정밀 좌표는 별도 확인.",
         "evidence_images": [
           "research-j18-01.webp"
         ],
-        "map_identification_status": "matched"
+        "map_identification_status": "coordinate_matched"
       },
       "image_search_name": "Al-Falak Sculpture",
       "recommendation_assessment_history": [
@@ -1337,31 +1348,33 @@
           "reason": "이전 기록은 있으나 이전 장소의 최근 형태·받침대 자료가 부족하다.",
           "remaining": "이전된 자리의 최근 사진과 형태 대조·정확한 핀",
           "scope": "현재 확보 이미지와 기존 조사 기록 검토; 공개 자료 전체의 양을 새로 조사한 결과가 아님"
+        },
+        {
+          "date": "2026-09-30",
+          "criteria": "종합 추천 v1",
+          "previous": "검토",
+          "result": "검토",
+          "reason": "금속 궤도와 구체의 큰 구조는 사진에서 보인다. 이전을 다룬 자료 이후의 설치 상태와 받침·부재 깊이를 확인할 자료가 부족해 검토를 유지한다.",
+          "remaining": "이전 이후 최근 설치 상태·궤도 부재 깊이와 받침·정밀 핀",
+          "scope": "2026-09-30 현재 확보 이미지 전체와 갱신된 조사·지도 식별 기록을 대조한 종합 의견. 공개 리소스 전체량·모든 항목의 최신 현장 상태를 새로 검증한 결과가 아님.",
+          "evidence_images": [
+            "research-j18-01.webp"
+          ],
+          "map_identification_status": "matched"
         }
       ],
       "landmark_type": "sculpture",
-      "catalogue_location": {
-        "source": "Sculptures of Jeddah",
-        "source_url": "http://www.sculpturesofjeddah.com/sculptures/detail/cosmos",
-        "location": "Intersection of Sari Street and Fahd Road",
-        "checked_at": "2026-10-30",
-        "previous_area": "Al-Falak 권역",
-        "map_query": "Intersection of Sari Street and Fahd Road Jeddah Saudi Arabia",
-        "note": "이번 위키 위치표에는 Cosmos 항목·좌표가 없다. Sculptures of Jeddah의 교차로 기록과 2020년 제다 시청 이전 완료 발표를 인용한 Sada 보도는 같은 교차로의 교량 옆 위치를 뒷받침한다. 지도 검색은 교차로 구역이며 작품의 개별 설치점을 뜻하지 않는다.",
-        "map_search_available": true,
-        "note_history": [
-          {
-            "checked_at": "2026-10-01",
-            "note": "Sculptures of Jeddah의 Location을 우선 표시한다. 지도 검색은 이 기록의 지역·시설을 검색하며 작품의 정확한 핀을 뜻하지 않는다. 2020년 시청 발표를 인용한 보도는 같은 교차로의 교량 옆으로 이전했다고 설명한다. 교차로 중심을 작품의 핀으로 사용하지 않는다."
-          }
-        ]
-      },
       "location_verification": {
-        "date": "2026-10-30",
-        "status": "road_area_only",
-        "source_url": "http://www.sculpturesofjeddah.com/sculptures/detail/cosmos",
-        "note": "이번 위키 위치표에는 Cosmos 항목·좌표가 없다. Sculptures of Jeddah의 교차로 기록과 2020년 제다 시청 이전 완료 발표를 인용한 Sada 보도는 같은 교차로의 교량 옆 위치를 뒷받침한다. 지도 검색은 교차로 구역이며 작품의 개별 설치점을 뜻하지 않는다.",
-        "individual_pin_verified": false
+        "date": "2026-12-03",
+        "status": "satellite_matched",
+        "source_url": "https://www.arcgis.com/apps/mapviewer/index.html?basemapUrl=https%3A%2F%2Fservices.arcgisonline.com%2FArcGIS%2Frest%2Fservices%2FWorld_Imagery%2FMapServer&center=39.177445%2C21.584277&level=19",
+        "imagery_date": "2026-02-06",
+        "map_coordinate_strings": [
+          "21.584277",
+          "39.177445"
+        ],
+        "note": "위성영상에 보이는 원형 받침 중심을 확인했다. 납품용 측량 좌표와 구분한다.",
+        "precise_pin_verified": false
       },
       "fact_check_history": [
         {
@@ -1373,6 +1386,43 @@
           "precise_pin_verified": false,
           "model_overlap_verified": false,
           "checked_scope": "general"
+        },
+        {
+          "date": "2026-10-30",
+          "result": "부분 확인 — 상세 제작 검증 미완료",
+          "checked": "2020-01-03 보도가 제다 시청의 이전 완료 발표를 인용. Sari Street × King Fahd Road 교량 옆으로 이동한 경위 확인. 2022 촬영자 기록과 구분해 보강.",
+          "remaining": "이전 이후 최근 설치 상태·궤도 부재 깊이와 받침·정밀 핀",
+          "visual_claim_check": "위치 출처와 지도 장소명·사진·도로 또는 공식 설치 구역을 대조. 위성영상·사진의 촬영일, 현재 현장 존치·정밀 치수 검증 완료로 확대하지 않음.",
+          "precise_pin_verified": false,
+          "model_overlap_verified": false,
+          "checked_scope": "general"
+        }
+      ],
+      "catalogue_location_history": [
+        {
+          "source": "Sculptures of Jeddah",
+          "source_url": "http://www.sculpturesofjeddah.com/sculptures/detail/cosmos",
+          "location": "Intersection of Sari Street and Fahd Road",
+          "checked_at": "2026-10-30",
+          "previous_area": "Al-Falak 권역",
+          "map_query": "Intersection of Sari Street and Fahd Road Jeddah Saudi Arabia",
+          "note": "이번 위키 위치표에는 Cosmos 항목·좌표가 없다. Sculptures of Jeddah의 교차로 기록과 2020년 제다 시청 이전 완료 발표를 인용한 Sada 보도는 같은 교차로의 교량 옆 위치를 뒷받침한다. 지도 검색은 교차로 구역이며 작품의 개별 설치점을 뜻하지 않는다.",
+          "map_search_available": true,
+          "note_history": [
+            {
+              "checked_at": "2026-10-01",
+              "note": "Sculptures of Jeddah의 Location을 우선 표시한다. 지도 검색은 이 기록의 지역·시설을 검색하며 작품의 정확한 핀을 뜻하지 않는다. 2020년 시청 발표를 인용한 보도는 같은 교차로의 교량 옆으로 이전했다고 설명한다. 교차로 중심을 작품의 핀으로 사용하지 않는다."
+            }
+          ]
+        }
+      ],
+      "location_verification_history": [
+        {
+          "date": "2026-10-30",
+          "status": "road_area_only",
+          "source_url": "http://www.sculpturesofjeddah.com/sculptures/detail/cosmos",
+          "note": "이번 위키 위치표에는 Cosmos 항목·좌표가 없다. Sculptures of Jeddah의 교차로 기록과 2020년 제다 시청 이전 완료 발표를 인용한 Sada 보도는 같은 교차로의 교량 옆 위치를 뒷받침한다. 지도 검색은 교차로 구역이며 작품의 개별 설치점을 뜻하지 않는다.",
+          "individual_pin_verified": false
         }
       ]
     },
@@ -1777,11 +1827,11 @@
       "name": "The Fist",
       "city": "Jeddah",
       "type": "조형물",
-      "area": "Prince Sultan Street · 개별 설치점 미확인",
+      "area": "Prince Sultan Road · Fist Roundabout",
       "visual_recommendation": "보통",
       "character": "주먹을 크게 확대해 세운 단순하고 강한 형태. 원거리 실루엣의 식별력이 좋다.",
-      "location_and_state_evidence": "복원 보도 · 현재 위치 보강",
-      "followup": "The Thumb 등 다른 손 조각과 구분. 복원 기사가 오래되어 최근 존치·받침대·핀 확인 필요.",
+      "location_and_state_evidence": "작품 카탈로그·아랍어 지도·Esri 위성영상 대조",
+      "followup": "현장 사진으로 손가락의 돌출 깊이와 손목에서 받침대로 이어지는 경사 확인.",
       "confidence": "partial",
       "coordinates": null,
       "footprint": null,
@@ -1792,25 +1842,33 @@
           "url": "https://saudigazette.com.sa/article/106009"
         },
         {
-          "title": "Sculptures of Jeddah · 작품 소개·Location",
-          "url": "http://www.sculpturesofjeddah.com/sculptures/detail/the-fist"
+          "title": "Sculptures of Jeddah · 작품과 설치 위치",
+          "url": "https://sculpturesofjeddah.com/sculptures/detail/the-fist"
+        },
+        {
+          "title": "Waze · Fist Roundabout (دوار القبضة)",
+          "url": "https://www.waze.com/ar/live-map/directions/sa/mkh-almkrmh/jdh/dwar-alqbdhh?to=place.ChIJS9LxWY_awxUR3iJW1zrddaE"
+        },
+        {
+          "title": "Esri World Imagery · 설치점 대조",
+          "url": "https://www.arcgis.com/apps/mapviewer/index.html?basemapUrl=https%3A%2F%2Fservices.arcgisonline.com%2FArcGIS%2Frest%2Fservices%2FWorld_Imagery%2FMapServer&center=39.143662%2C21.584214&level=19"
         }
       ],
       "map_search_url": "https://www.google.com/maps/search/?api=1&query=The%20Fist%20Jeddah%20Saudi%20Arabia",
       "review_status": "선정 전",
       "scope_group": "Jeddah",
       "fact_check": {
-        "date": "2026-10-30",
+        "date": "2026-12-03",
         "result": "부분 확인 — 상세 제작 검증 미완료",
-        "checked": "2014 복원 보도에서 The Fist 식별 확인.",
-        "remaining": "최근 존치·설치 상태와 실제 위치, 손·받침의 세부 깊이·정밀 핀",
-        "visual_claim_check": "위치 출처와 지도 장소명·사진·도로 또는 공식 설치 구역을 대조. 위성영상·사진의 촬영일, 현재 현장 존치·정밀 치수 검증 완료로 확대하지 않음.",
+        "checked": "작품 카탈로그의 Fist Roundabout과 아랍어 지도 표기(دوار القبضة)를 대조했다. 2026년 1월 25일자 Esri 위성영상에서 Prince Sultan Road 중앙 교통섬의 원형 녹지와 그 안의 구조물·그림자를 확인했다. 구조물 중심을 위치 확인용 좌표로 기록했다.",
+        "remaining": "위성영상 촬영 이후 현장 상태, 조형물과 받침대의 세부 치수, 납품용 정밀 좌표",
+        "visual_claim_check": "작품 카탈로그·현장 사진으로 조형물을 식별하고 아랍어 지도와 위성영상으로 교통섬 내 설치점을 대조함.",
         "precise_pin_verified": false,
         "model_overlap_verified": false,
         "checked_scope": "general"
       },
-      "decision_note": "Prince Sultan Street 기록 · 개별 설치점·최근 현장 상태 확인",
-      "overview": "Jeddah의 공공미술 작품 The Fist다. 확대된 주먹을 소재로 한 조형물로, 복원 보도와 과거 사진이 남아 있다.",
+      "decision_note": "최근 현장 상태와 받침대 세부 확인",
+      "overview": "César Baldaccini의 공공미술 작품으로, 제다 Prince Sultan Road의 Fist Roundabout에 설치됐다. 작품 카탈로그는 힘을 상징하는 조각으로 소개한다.",
       "recommendation_review": {
         "date": "2026-09-29",
         "previous": "추천",
@@ -1819,17 +1877,17 @@
         "basis": "현재 로컬 사진·렌더링 및 기존 조사 기록에 대한 형태 의견; 최신 현장·좌표·치수 검증과 별개"
       },
       "recommendation_assessment": {
-        "date": "2026-09-30",
+        "date": "2026-12-03",
         "criteria": "종합 추천 v1",
         "previous": "검토",
         "result": "검토",
-        "reason": "주먹과 경사진 받침대의 큰 윤곽은 사진에서 분명하다. 현재 존치 근거와 위치가 충분히 대조되지 않아 강한 형태만으로 추천하지 않는다.",
-        "remaining": "최근 존치·설치 상태와 실제 위치, 손·받침의 세부 깊이·정밀 핀",
-        "scope": "2026-09-30 현재 확보 이미지 전체와 갱신된 조사·지도 식별 기록을 대조한 종합 의견. 공개 리소스 전체량·모든 항목의 최신 현장 상태를 새로 검증한 결과가 아님.",
+        "reason": "주먹과 경사진 받침대의 윤곽은 사진에서 분명하다. 설치점을 대조했으며 최근 현장 상태와 받침대 세부를 추가 확인해야 한다.",
+        "remaining": "최근 현장 상태, 손과 받침대의 세부 치수, 납품용 정밀 좌표",
+        "scope": "작품 사진과 설치점 대조. 최근 현장 상태와 제작 치수는 별도 확인.",
         "evidence_images": [
           "research-j22-01.webp"
         ],
-        "map_identification_status": "unresolved"
+        "map_identification_status": "coordinate_matched"
       },
       "image_search_name": "The Fist",
       "recommendation_assessment_history": [
@@ -1844,28 +1902,35 @@
         }
       ],
       "landmark_type": "sculpture",
-      "catalogue_location": {
-        "source": "Sculptures of Jeddah",
-        "source_url": "http://www.sculpturesofjeddah.com/sculptures/detail/the-fist",
-        "location": "Prince Sultan Street",
-        "checked_at": "2026-10-30",
-        "previous_area": "Jeddah 도로변 · 현재 위치 확인 필요",
-        "map_query": "Prince Sultan Street Jeddah Saudi Arabia",
-        "note": "이번 위키 위치표에는 The Fist 항목·좌표가 없다. Sculptures of Jeddah는 Prince Sultan Street·Fist Roundabout을 기재하지만 개별 설치점은 이번 대조에서 확인하지 못했다. 지도 검색은 도로 구역이며 다른 작품의 좌표를 대신 사용하지 않는다.",
-        "map_search_available": true,
-        "note_history": [
-          {
-            "checked_at": "2026-10-01",
-            "note": "Sculptures of Jeddah의 Location을 우선 표시한다. 지도 검색은 이 기록의 지역·시설을 검색하며 작품의 정확한 핀을 뜻하지 않는다. Prince Sultan Street는 도로 수준의 위치 기록이다. 조형물의 현재 설치 지점과 개별 핀은 미확인이다."
-          }
-        ]
-      },
+      "catalogue_location_history": [
+        {
+          "source": "Sculptures of Jeddah",
+          "source_url": "http://www.sculpturesofjeddah.com/sculptures/detail/the-fist",
+          "location": "Prince Sultan Street",
+          "checked_at": "2026-10-30",
+          "previous_area": "Jeddah 도로변 · 현재 위치 확인 필요",
+          "map_query": "Prince Sultan Street Jeddah Saudi Arabia",
+          "note": "이번 위키 위치표에는 The Fist 항목·좌표가 없다. Sculptures of Jeddah는 Prince Sultan Street·Fist Roundabout을 기재하지만 개별 설치점은 이번 대조에서 확인하지 못했다. 지도 검색은 도로 구역이며 다른 작품의 좌표를 대신 사용하지 않는다.",
+          "map_search_available": true,
+          "note_history": [
+            {
+              "checked_at": "2026-10-01",
+              "note": "Sculptures of Jeddah의 Location을 우선 표시한다. 지도 검색은 이 기록의 지역·시설을 검색하며 작품의 정확한 핀을 뜻하지 않는다. Prince Sultan Street는 도로 수준의 위치 기록이다. 조형물의 현재 설치 지점과 개별 핀은 미확인이다."
+            }
+          ]
+        }
+      ],
       "location_verification": {
-        "date": "2026-10-30",
-        "status": "road_area_only",
-        "source_url": "http://www.sculpturesofjeddah.com/sculptures/detail/the-fist",
-        "note": "이번 위키 위치표에는 The Fist 항목·좌표가 없다. Sculptures of Jeddah는 Prince Sultan Street·Fist Roundabout을 기재하지만 개별 설치점은 이번 대조에서 확인하지 못했다. 지도 검색은 도로 구역이며 다른 작품의 좌표를 대신 사용하지 않는다.",
-        "individual_pin_verified": false
+        "date": "2026-12-03",
+        "status": "satellite_matched",
+        "source_url": "https://www.arcgis.com/apps/mapviewer/index.html?basemapUrl=https%3A%2F%2Fservices.arcgisonline.com%2FArcGIS%2Frest%2Fservices%2FWorld_Imagery%2FMapServer&center=39.143662%2C21.584214&level=19",
+        "imagery_date": "2026-01-25",
+        "map_coordinate_strings": [
+          "21.584214",
+          "39.143662"
+        ],
+        "note": "Prince Sultan Road 원형 교통섬 안 조형물 중심을 위치 확인용 좌표로 기록했다.",
+        "precise_pin_verified": false
       },
       "fact_check_history": [
         {

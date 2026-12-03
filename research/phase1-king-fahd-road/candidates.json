@@ -1013,11 +1013,13 @@
       "road_relationship": "인접",
       "selection_suggestion": "검토",
       "visual_character": "마주 보는 두 타워와 높이가 다른 상부 연결 브리지 두 개. 타워 사이 빈 공간과 연결 구조가 식별점.",
-      "status_evidence": "CSBE 건축 연구·역사 외관 사진",
+      "status_evidence": "CSBE 건축 연구·리야드 왕립위원회 건축 기록·Esri 위성영상",
       "confidence": "partial",
-      "verification_notes": "CSBE Figure 19의 외관 사진에서 두 타워와 연결부를 확인. 재단 공식 자료라는 기존 출처 표시는 정정. 삼각 평면은 별도 도면 대조 전까지 단정하지 않음. 기존 B11 Al Faisaliah Center 모델의 부속 영역과 겹치는지 footprint 대조 필요. 로컬 B11.glb의 노드명 alfaisaliahtower_bake와 단일 메시를 확인했으나, 메시명·바운딩박스만으로 재단 부속동 포함 여부는 확정할 수 없음.",
+      "verification_notes": "기존 B11 Al Faisaliah Center 모델과 제작 범위 대조 필요. B11.glb의 단일 메시와 바운딩박스를 확인했으며, 재단 부속동 포함 여부는 모델 형상과 건물 외곽을 대조해 확인해야 한다.",
       "sources": [
-        "https://www.csbe.org/riyadh-architecture-in-one-hundred-years-1"
+        "https://www.csbe.org/riyadh-architecture-in-one-hundred-years-1",
+        "https://www.rcrc.gov.sa/wp-content/uploads/2019/10/Riyadh.English.pdf#page=120",
+        "https://www.arcgis.com/apps/mapviewer/index.html?basemapUrl=https%3A%2F%2Fservices.arcgisonline.com%2FArcGIS%2Frest%2Fservices%2FWorld_Imagery%2FMapServer&center=46.683542%2C24.690952&level=19"
       ],
       "map_search_url": "https://www.google.com/maps/search/?api=1&query=King%20Faisal%20Foundation%20Headquarters%20Riyadh%20Saudi%20Arabia",
       "latitude": null,
@@ -1026,14 +1028,14 @@
       "review_status": "검토 중",
       "scope_group": "King Fahd Road 주변",
       "fact_check": {
-        "date": "2026-09-23",
+        "date": "2026-12-03",
         "result": "부분 확인 — 상세 제작 검증 미완료",
-        "checked": "CSBE Figure 19에서 두 타워·상부 연결부 확인. 재단 공식 출처라는 표시 정정.",
-        "remaining": "B11 모델 부속 영역과 중복, 평면·모델 경계·정밀 핀",
+        "checked": "2025년 12월 8일자 Esri 위성영상에서 마주 보는 두 삼각형 지붕을 확인했다. CSBE 도판의 두 타워와 연결 브리지, 리야드 왕립위원회 기록의 본부 배치와 일치한다. 본부 대표점은 같은 단지의 연구센터 핀에서 약 120m 서쪽에 있다.",
+        "remaining": "B11 모델의 부속 영역과 중복 여부, 상세 평면·모델 경계·납품용 정밀 좌표",
         "visual_claim_check": "주요 형태를 출처 본문 또는 사진·도판과 대조",
         "precise_pin_verified": false,
         "model_overlap_verified": false,
-        "checked_scope": "appearance"
+        "checked_scope": "appearance_and_location"
       },
       "decision_note": "기존 B11 Al Faisaliah 모델 부속 영역과 중복 확인",
       "overview": "Riyadh의 King Faisal Foundation 본사 건물이다. Al Faisaliah 인근에 있어 기존 Al Faisaliah 모델에 포함된 주변 건축물과 범위를 비교할 필요가 있다.",

@@ -318,8 +318,8 @@
         "file": "research-j14-user-01.png",
         "width": 596,
         "height": 335,
-        "alt": "Khuzam Palace · 궁전 대문 정면",
-        "caption": "사용자 제공 궁전 대문 사진. 카드 썸네일 전용.",
+        "alt": "Khuzam Palace Gate · 북쪽 대문 정면",
+        "caption": "사용자 제공 북쪽 대문 정면 사진.",
         "kind": "외관 사진",
         "source": "사용자 제공 · 원출처 미확인",
         "source_url": null,
@@ -332,27 +332,7 @@
         "processing": "사용자 제공 파일 원본 유지 · 썸네일만 화면 크롭",
         "sha256": "111d51cc2907913fd87b017dc5d6b3a7dea49ef2522948cf5b31600b55c8ff33",
         "thumbnail_position": "50% 50%",
-        "thumbnail_only": true,
         "provided_filename": "codex-clipboard-4b63dc1f-c087-4650-bd49-3a3ffb063b47.png"
-      },
-      {
-        "file": "research-j14-01.webp",
-        "width": 1280,
-        "height": 800,
-        "alt": "Khuzam Palace · Khuzam Palace 본체의 입구 외관. 별도 후보인 궁전 대문 사진과 구분.",
-        "caption": "Khuzam Palace 본체의 입구 외관. 별도 후보인 궁전 대문 사진과 구분.",
-        "kind": "외관 사진",
-        "source": "Saudipedia",
-        "source_url": "https://saudipedia.com/en/khuzam-palace",
-        "original_url": "https://saudipedia.com/var/site/storage/images/5/5/0/3/7283055-1-eng-GB/58fc9b613f26-164220.jpg",
-        "photographer": "SPA",
-        "date_note": "촬영일 미확인",
-        "license": "재사용 조건 미확인",
-        "license_url": null,
-        "accessed_at": "2026-09-28",
-        "processing": "원본 프레임 유지 · 최대 1600px 축소 및 WebP 변환 · 썸네일만 화면 크롭",
-        "sha256": "d3d555194593c6e65a16e5398e463719e3365dbf38e92b9171c310d29e59c766",
-        "thumbnail_position": "50% 50%"
       }
     ],
     "J15": [

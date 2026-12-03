@@ -151,6 +151,29 @@ def render_image_gallery(images):
     return '<h5>외형 이미지</h5><div class="photo-gallery">' + "".join(figures) + '</div>' if figures else ''
 
 
+def render_map_coordinates(map_record):
+    if map_record.get("suppress_coordinate_display"):
+        return ""
+    rows = []
+    for place in map_record.get("places") or [map_record.get("coordinate_reference", map_record)]:
+        if place["status"] not in {"matched", "coordinate_matched"}:
+            continue
+        coordinates = place.get("coordinate_strings")
+        if not coordinates:
+            continue
+        latitude, longitude = coordinates
+        if not (16 <= float(latitude) <= 33 and 34 <= float(longitude) <= 56):
+            raise ValueError(f"Coordinate outside Saudi Arabia: {coordinates}")
+        label = place.get("coordinate_label")
+        name = f'<span>{esc(label)}</span>' if label else ""
+        rows.append(f'<p class="coordinate-row">{name}<code>{esc(latitude)}, {esc(longitude)}</code></p>')
+    if not rows:
+        return ""
+    return ('<section class="coordinate-record"><h5>위치 확인용 좌표</h5>'
+            + "".join(rows)
+            + '<p class="coordinate-note">WGS84 · 위도, 경도 · 납품용 정밀 좌표 별도 확인</p></section>')
+
+
 def render_card(item):
     shared_model = item.get('shared_model', False)
     map_record = item["map_record"]
@@ -190,6 +213,8 @@ def render_card(item):
     area_text = f'사이트 기재 위치 · {item["area"]}' if catalogue_location else item["area"]
     location_detail = (f'<section class="location-record"><h5>위치 기록</h5>'
                        f'<p>{esc(catalogue_location["note"])}</p></section>' if catalogue_location else '')
+    coordinate_detail = (render_map_coordinates(map_record)
+                         if not (shared_model or catalogue_location or suppress_map) else '')
     image_search_name = item.get("image_search_name") or item["name"]
     city = item["city"]
     image_search_query = (image_search_name if re.search(rf"\b{re.escape(city)}\b", image_search_name, re.IGNORECASE)
@@ -288,7 +313,7 @@ def render_card(item):
         <p class="character">{esc(item['visual_character'])}</p>{model_scope_note}
         {decision_note}
         <div class="card-actions"><details><summary>상세 정보 <svg class="chevron" aria-hidden="true" viewBox="0 0 16 16"><path d="m4 6 4 4 4-4"/></svg></summary>
-          <div class="detail-body">{overview}{model_scope_detail}{location_detail}{reason}{relation_detail}{appearance}{checked}
+          <div class="detail-body">{overview}{coordinate_detail}{model_scope_detail}{location_detail}{reason}{relation_detail}{appearance}{checked}
 {review_details}
             <h5>출처</h5><ul class="sources">{sources}</ul>{render_image_gallery(images)}</div>
         </details><div class="card-external-links">{map_control}{external_links}</div></div>

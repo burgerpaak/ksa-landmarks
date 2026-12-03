@@ -237,6 +237,9 @@ details[open] summary > .chevron { transform: rotate(180deg); }
 .map-link:hover, .image-search-link:hover, .sources a:hover { color: var(--accent-strong); text-decoration: underline; }
 .detail-body { padding: 0 0 20px; font-size: 11px; color: var(--ink-soft); line-height: 1.85; }
 .detail-body h5 { font-size: 10px; font-weight: 500; color: var(--ink-mute); margin: 14px 0 4px; }
+.coordinate-row { display:flex; flex-wrap:wrap; gap:0 10px; align-items:baseline; }
+.coordinate-row code { font-family:var(--mono); font-size:1em; color:var(--ink); overflow-wrap:anywhere; }
+.coordinate-note { color:var(--ink-mute); font-size:.92em; margin-top:4px; }
 .sources { list-style: none; }
 .sources li + li { margin-top: 7px; }
 .sources a { color: var(--accent); }
