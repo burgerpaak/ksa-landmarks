@@ -360,30 +360,123 @@
       }
     },
     "J23": {
-      "status": "unresolved",
-      "note": "공식 설치 구역 Al Arbaeen Lagoon을 재확인. 구역 지도 검색은 제공하되 작품별 고유 장소·정밀 핀은 미확인. 과거 Jeddah Sculpture Museum 명칭 검색과 구분.",
-      "checked_at": "2026-10-30"
+      "status": "coordinate_matched",
+      "url": "https://www.google.com/maps/search/?api=1&query=21.493462%2C39.184625",
+      "coordinate_strings": [
+        "21.493462",
+        "39.184625"
+      ],
+      "coordinate_label": "위성영상상 받침 중심",
+      "place_name": "Circular Mass",
+      "checked_at": "2026-12-03",
+      "imagery_date": "2026-02-06",
+      "pin_source": "Esri World Imagery 확대 수준 19에서 작품 사진과 대조해 읽은 WGS84 참고 좌표.",
+      "note": "2026년 2월 6일자 Esri 위성영상 대조. 작품 사진에 보이는 알자팔리 모스크와 굽은 산책로를 대조했다. 모스크 북쪽에 나란한 두 수반 중 남동쪽 수반의 기둥 받침 중심을 기록했다.",
+      "sources": [
+        "https://www.jeddahalbalad.sa/ar/our-nitiatives/sculpture-parks",
+        "https://www.arcgis.com/apps/mapviewer/index.html?basemapUrl=https%3A%2F%2Fservices.arcgisonline.com%2FArcGIS%2Frest%2Fservices%2FWorld_Imagery%2FMapServer&center=39.184625%2C21.493462&level=19"
+      ],
+      "previous_record": {
+        "status": "unresolved",
+        "note": "공식 설치 구역 Al Arbaeen Lagoon을 재확인. 구역 지도 검색은 제공하되 작품별 고유 장소·정밀 핀은 미확인. 과거 Jeddah Sculpture Museum 명칭 검색과 구분.",
+        "checked_at": "2026-10-30"
+      }
     },
     "J24": {
-      "status": "unresolved",
-      "note": "공식 설치 구역 Al Arbaeen Lagoon을 재확인. 구역 지도 검색은 제공하되 작품별 고유 장소·정밀 핀은 미확인. 과거 Jeddah Sculpture Museum 명칭 검색과 구분.",
-      "checked_at": "2026-10-30"
+      "status": "coordinate_matched",
+      "url": "https://www.google.com/maps/search/?api=1&query=21.490275%2C39.184810",
+      "coordinate_strings": [
+        "21.490275",
+        "39.184810"
+      ],
+      "coordinate_label": "위성영상상 받침 중심",
+      "place_name": "The Illusion of the Second Cube",
+      "checked_at": "2026-12-03",
+      "imagery_date": "2026-02-06",
+      "pin_source": "Esri World Imagery 확대 수준 19에서 작품 사진과 대조해 읽은 WGS84 참고 좌표.",
+      "note": "2026년 2월 6일자 Esri 위성영상 대조. 개장 사진에 색을 입힌 큐브가 잔디광장 옆 수반 안에 보인다. 야자수 열과 굽은 산책로를 위성영상과 대조해 받침 중심을 기록했다.",
+      "sources": [
+        "https://www.jeddahalbalad.sa/ar/our-nitiatives/sculpture-parks",
+        "https://www.arcgis.com/apps/mapviewer/index.html?basemapUrl=https%3A%2F%2Fservices.arcgisonline.com%2FArcGIS%2Frest%2Fservices%2FWorld_Imagery%2FMapServer&center=39.184810%2C21.490275&level=19",
+        "https://www.arabnews.com/saudi-arabia/new-lake-park-in-historic-jeddah-highlights-cultural-destination-2115801"
+      ],
+      "previous_record": {
+        "status": "unresolved",
+        "note": "공식 설치 구역 Al Arbaeen Lagoon을 재확인. 구역 지도 검색은 제공하되 작품별 고유 장소·정밀 핀은 미확인. 과거 Jeddah Sculpture Museum 명칭 검색과 구분.",
+        "checked_at": "2026-10-30"
+      }
     },
     "J25": {
-      "status": "unresolved",
-      "note": "공식 설치 구역 Al Arbaeen Lagoon을 재확인. 구역 지도 검색은 제공하되 작품별 고유 장소·정밀 핀은 미확인. 과거 Jeddah Sculpture Museum 명칭 검색과 구분.",
-      "checked_at": "2026-10-30",
-      "suppress_search": true
+      "status": "coordinate_candidate",
+      "url": "https://www.google.com/maps/search/?api=1&query=21.489948%2C39.183603",
+      "coordinate_strings": [
+        "21.489948",
+        "39.183603"
+      ],
+      "coordinate_label": "설치 후보점",
+      "place_name": "Flexibility of Balance",
+      "checked_at": "2026-12-03",
+      "imagery_date": "2026-02-06",
+      "pin_source": "Esri World Imagery 확대 수준 19에서 작품 사진과 대조해 읽은 WGS84 참고 좌표.",
+      "note": "2026년 2월 6일자 Esri 위성영상 대조. 현장 사진의 붉은 자전거길과 도로변 수반을 대조했다. 남서쪽 수반 안에 붉은 형태가 보이지만 수목과 그림자로 윤곽이 가려져 설치 후보점으로 기록했다.",
+      "sources": [
+        "https://www.jeddahalbalad.sa/ar/our-nitiatives/sculpture-parks",
+        "https://www.arcgis.com/apps/mapviewer/index.html?basemapUrl=https%3A%2F%2Fservices.arcgisonline.com%2FArcGIS%2Frest%2Fservices%2FWorld_Imagery%2FMapServer&center=39.183603%2C21.489948&level=19",
+        "https://www.alriyadh.com/media/article/2025/08/21/img/4404726985.jpg"
+      ],
+      "previous_record": {
+        "status": "unresolved",
+        "note": "공식 설치 구역 Al Arbaeen Lagoon을 재확인. 구역 지도 검색은 제공하되 작품별 고유 장소·정밀 핀은 미확인. 과거 Jeddah Sculpture Museum 명칭 검색과 구분.",
+        "checked_at": "2026-10-30",
+        "suppress_search": true
+      }
     },
     "J26": {
-      "status": "unresolved",
-      "note": "공식 설치 구역 Al Arbaeen Lagoon을 재확인. 구역 지도 검색은 제공하되 작품별 고유 장소·정밀 핀은 미확인. 과거 Jeddah Sculpture Museum 명칭 검색과 구분.",
-      "checked_at": "2026-10-30"
+      "status": "coordinate_matched",
+      "url": "https://www.google.com/maps/search/?api=1&query=21.490886%2C39.185143",
+      "coordinate_strings": [
+        "21.490886",
+        "39.185143"
+      ],
+      "coordinate_label": "위성영상상 받침 중심",
+      "place_name": "The Bird (Joan Miró)",
+      "checked_at": "2026-12-03",
+      "imagery_date": "2026-02-06",
+      "pin_source": "Esri World Imagery 확대 수준 19에서 작품 사진과 대조해 읽은 WGS84 참고 좌표.",
+      "note": "2026년 2월 6일자 Esri 위성영상 대조. 공원 개장 사진에서 새 조각 뒤로 호수가 보인다. 호숫가 동선과 원형 수반의 굴곡을 위성영상과 대조해 받침 중심을 기록했다.",
+      "sources": [
+        "https://www.jeddahalbalad.sa/ar/our-nitiatives/sculpture-parks",
+        "https://www.arcgis.com/apps/mapviewer/index.html?basemapUrl=https%3A%2F%2Fservices.arcgisonline.com%2FArcGIS%2Frest%2Fservices%2FWorld_Imagery%2FMapServer&center=39.185143%2C21.490886&level=19",
+        "https://www.akhbaar24.com/article/detail/606482"
+      ],
+      "previous_record": {
+        "status": "unresolved",
+        "note": "공식 설치 구역 Al Arbaeen Lagoon을 재확인. 구역 지도 검색은 제공하되 작품별 고유 장소·정밀 핀은 미확인. 과거 Jeddah Sculpture Museum 명칭 검색과 구분.",
+        "checked_at": "2026-10-30"
+      }
     },
     "J27": {
-      "status": "unresolved",
-      "note": "공식 설치 구역 Al Arbaeen Lagoon을 재확인. 구역 지도 검색은 제공하되 작품별 고유 장소·정밀 핀은 미확인. 과거 Jeddah Sculpture Museum 명칭 검색과 구분.",
-      "checked_at": "2026-10-30"
+      "status": "coordinate_matched",
+      "url": "https://www.google.com/maps/search/?api=1&query=21.493492%2C39.184539",
+      "coordinate_strings": [
+        "21.493492",
+        "39.184539"
+      ],
+      "coordinate_label": "위성영상상 받침 중심",
+      "place_name": "Oval with Points",
+      "checked_at": "2026-12-03",
+      "imagery_date": "2026-02-06",
+      "pin_source": "Esri World Imagery 확대 수준 19에서 작품 사진과 대조해 읽은 WGS84 참고 좌표.",
+      "note": "2026년 2월 6일자 Esri 위성영상 대조. 공식 사진에서 타원 조각 뒤로 Circular Mass와 알자팔리 모스크가 함께 보인다. 두 수반의 상대 배치를 위성영상과 대조해 북서쪽 수반의 받침 중심을 기록했다.",
+      "sources": [
+        "https://www.jeddahalbalad.sa/ar/our-nitiatives/sculpture-parks",
+        "https://www.arcgis.com/apps/mapviewer/index.html?basemapUrl=https%3A%2F%2Fservices.arcgisonline.com%2FArcGIS%2Frest%2Fservices%2FWorld_Imagery%2FMapServer&center=39.184539%2C21.493492&level=19"
+      ],
+      "previous_record": {
+        "status": "unresolved",
+        "note": "공식 설치 구역 Al Arbaeen Lagoon을 재확인. 구역 지도 검색은 제공하되 작품별 고유 장소·정밀 핀은 미확인. 과거 Jeddah Sculpture Museum 명칭 검색과 구분.",
+        "checked_at": "2026-10-30"
+      }
     },
     "N01": {
       "status": "matched",

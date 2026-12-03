@@ -9,6 +9,7 @@ from urllib.parse import urlsplit, urlencode
 
 REVIEW_STATES = {"검토 중": "review", "선정": "selected", "제외": "excluded"}
 PRIORITIES = {"추천": 1, "검토": 2, "보류": 3}
+COORDINATE_MAP_LABELS = {"coordinate_matched": "지도 (좌표)", "coordinate_candidate": "지도 (후보)"}
 LANDMARK_TYPES = {
     "shared-model": ("공통 모델", "공통 배치용 모델"),
     "tower": ("Tower", "타워"),
@@ -113,13 +114,13 @@ def load_candidates(root):
         REVIEW_STATES[item["review_status"]]
         LANDMARK_TYPES[item["landmark_type"]]
         record = map_records[item["id"]]
-        if record["status"] not in {"matched", "coordinate_matched", "unresolved"}:
+        if record["status"] not in {"matched", "unresolved", *COORDINATE_MAP_LABELS}:
             raise ValueError(f"Unknown map audit status: {item['id']}")
         if record["status"] == "matched":
             cid = str(record.get("cid", ""))
             if not cid.isdecimal() or record.get("url") != f"https://www.google.com/maps?cid={cid}":
                 raise ValueError(f"Invalid audited place link: {item['id']}")
-        if record["status"] == "coordinate_matched":
+        if record["status"] in COORDINATE_MAP_LABELS:
             lat, lon = record["coordinate_strings"]
             if not (16 <= float(lat) <= 33 and 34 <= float(lon) <= 56):
                 raise ValueError(f"Coordinate outside Saudi Arabia: {item['id']}")
@@ -156,7 +157,7 @@ def render_map_coordinates(map_record):
         return ""
     rows = []
     for place in map_record.get("places") or [map_record.get("coordinate_reference", map_record)]:
-        if place["status"] not in {"matched", "coordinate_matched"}:
+        if place["status"] not in {"matched", *COORDINATE_MAP_LABELS}:
             continue
         coordinates = place.get("coordinate_strings")
         if not coordinates:
@@ -179,9 +180,9 @@ def render_card(item):
     map_record = item["map_record"]
     catalogue_location = item.get("catalogue_location")
     place_verified = map_record["status"] == "matched"
-    coordinate_verified = map_record["status"] == "coordinate_matched"
-    map_url = map_record["url"] if place_verified or coordinate_verified else item["map_search_url"]
-    map_label = "지도 (좌표)" if coordinate_verified else "지도" if place_verified else "지도 검색"
+    coordinate_label = COORDINATE_MAP_LABELS.get(map_record["status"])
+    map_url = map_record["url"] if place_verified or coordinate_label else item["map_search_url"]
+    map_label = coordinate_label or ("지도" if place_verified else "지도 검색")
     # Catalogue Location is a named area, not a verified sculpture pin. Keep the
     # place audit intact; the user's catalogue view deliberately uses area search.
     if catalogue_location:
@@ -198,7 +199,7 @@ def render_card(item):
                               for place in map_record["places"])
     # Opt in per candidate; use the audited place pin, never the Maps view center.
     esri_view = item.get("esri_view")
-    if esri_view and not suppress_map and (place_verified or coordinate_verified):
+    if esri_view and not suppress_map and (place_verified or coordinate_label):
         # A multi-part landmark may use a separate viewing center without
         # changing its audited place pin (e.g. Hajj Terminal east and west).
         latitude, longitude = esri_view.get("center", map_record["coordinate_strings"])
