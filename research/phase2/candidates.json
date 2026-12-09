@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-18",
+  "checked_at": "2026-12-08",
   "candidates": [
     {
       "id": "J40",
@@ -1751,6 +1751,142 @@
         ],
         "result": "해당 타워의 공개 평면도·배치도 미확보. 다른 NHC 주거 사업 도면은 대상 자료로 사용하지 않음."
       }
+    },
+    {
+      "id": "N95",
+      "name": "NHC 4",
+      "city": "Riyadh",
+      "area": "북부 Riyadh",
+      "landmark_type": "building",
+      "visual_character": "도로변 건물로, 위성영상에서 도로 쪽 두 모서리의 원형 구조가 보인다.",
+      "overview": "Google 지도에 NHC 4로 등록된 리야드 북부의 건물이다. 사용자 제공 표에서 지정한 건물 위치를 지도 장소 핀으로 연결한다.",
+      "evidence": "Google 지도 단축 링크가 NHC 4 장소로 열리고, 등록 핀과 제공 표의 좌표는 약 0.6m 차이다. Esri 위성영상에서 장소 핀이 도로변 건물 지붕 안에 놓인다.",
+      "remaining": "건물의 용도와 정면 외관, 원형 구조의 제작 범위 확인",
+      "map_search_url": "https://www.google.com/maps/place/NHC+4/data=!4m6!3m5!1s0x3e2ee3000caadc5f:0xe3e2b7be80067ee5!8m2!3d24.7968272!4d46.6333855!16s%2Fg%2F11xtgltp7z",
+      "image_search_name": "NHC 4",
+      "map_record": {
+        "status": "matched",
+        "url": "https://www.google.com/maps/place/NHC+4/data=!4m6!3m5!1s0x3e2ee3000caadc5f:0xe3e2b7be80067ee5!8m2!3d24.7968272!4d46.6333855!16s%2Fg%2F11xtgltp7z",
+        "coordinate_strings": [
+          "24.7968272",
+          "46.6333855"
+        ],
+        "coordinate_label": "Google 지도 장소 핀",
+        "checked_at": "2026-12-08",
+        "source_url": "https://maps.app.goo.gl/mrYw1LpkQQDgg1jU6",
+        "provided_coordinates": {
+          "attachment": [
+            "24.79683",
+            "46.63339"
+          ],
+          "google_maps": [
+            "24.7968272",
+            "46.6333855"
+          ]
+        }
+      },
+      "esri_view": {
+        "level": 19
+      },
+      "sources": [
+        {
+          "title": "사용자 제공 Google 지도 장소",
+          "url": "https://maps.app.goo.gl/mrYw1LpkQQDgg1jU6"
+        }
+      ],
+      "research_checked_at": "2026-12-08"
+    },
+    {
+      "id": "N96",
+      "name": "NHC Academy",
+      "city": "Riyadh",
+      "area": "King Khalid International Airport 지구 · Riyadh",
+      "landmark_type": "building",
+      "visual_character": "위성영상에서 도로와 나란한 직사각형 지붕이 보이는 교육시설.",
+      "overview": "Balady+에 교육시설로 등록된 NHC Academy다. 리야드 북부 King Khalid International Airport 지구의 6232 Abdulrahman Bin Mufaireej 주소에 있다.",
+      "evidence": "Balady+ 장소 핀은 24.9435295, 46.6264896이다. 첨부 표의 24.94314, 46.62630과 약 47m 차이가 난다. Esri 위성영상에서 첨부 좌표는 도로변에, Balady+ 핀은 건물에 놓여 지도에 장소 핀을 적용했다.",
+      "remaining": "교육시설 정면 외관과 건물의 제작 경계 확인",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=24.9435295%2C46.6264896",
+      "image_search_name": "NHC Academy",
+      "map_record": {
+        "status": "coordinate_matched",
+        "url": "https://www.google.com/maps/search/?api=1&query=24.9435295%2C46.6264896",
+        "coordinate_strings": [
+          "24.9435295",
+          "46.6264896"
+        ],
+        "coordinate_label": "Balady+ 장소 핀",
+        "checked_at": "2026-12-08",
+        "source_url": "https://global-web.baladyplus.sa/place/8782198797",
+        "provided_coordinates": {
+          "attachment": [
+            "24.94314",
+            "46.62630"
+          ],
+          "balady": [
+            "24.9435295",
+            "46.6264896"
+          ]
+        }
+      },
+      "esri_view": {
+        "level": 19
+      },
+      "sources": [
+        {
+          "title": "사용자 제공 Balady+ 장소",
+          "url": "https://global-web.baladyplus.sa/place/8782198797"
+        }
+      ],
+      "research_checked_at": "2026-12-08"
+    },
+    {
+      "id": "N97",
+      "name": "NHC Sales Center – Khuzam Destination",
+      "city": "Riyadh",
+      "area": "Khuzam Destination · 북부 Riyadh",
+      "landmark_type": "building",
+      "visual_character": "두 직사각형 지붕 사이로 좁은 중앙 구간이 길게 이어지는 건물.",
+      "overview": "리야드 북부 Khuzam 주거 개발의 NHC 분양센터(مركز مبيعات وجهة خزام)다. NHC는 방문객이 이곳에서 개발 지구와 주택 분양 정보를 확인할 수 있도록 안내한다.",
+      "evidence": "NHC 공식 안내에서 분양센터를 확인했다. Balady+ 장소 핀은 24.937283, 46.630309이며, 첨부 표의 24.93719, 46.63031과 약 10m 차이다. Esri 위성영상에서 두 좌표가 같은 건물 범위에 놓인다.",
+      "remaining": "정면 외관과 연결부·주변 조경의 제작 범위 확인",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=24.937283%2C46.630309",
+      "image_search_name": "NHC Sales Center – Khuzam Destination",
+      "map_record": {
+        "status": "coordinate_matched",
+        "url": "https://www.google.com/maps/search/?api=1&query=24.937283%2C46.630309",
+        "coordinate_strings": [
+          "24.937283",
+          "46.630309"
+        ],
+        "coordinate_label": "Balady+ 장소 핀",
+        "checked_at": "2026-12-08",
+        "source_url": "https://global-web.baladyplus.sa/place/1911755454",
+        "provided_coordinates": {
+          "attachment": [
+            "24.93719",
+            "46.63031"
+          ],
+          "balady": [
+            "24.937283",
+            "46.630309"
+          ]
+        }
+      },
+      "esri_view": {
+        "level": 19
+      },
+      "sources": [
+        {
+          "title": "사용자 제공 Balady+ 장소",
+          "url": "https://global-web.baladyplus.sa/place/1911755454"
+        },
+        {
+          "title": "NHC 공식 분양센터 안내",
+          "url": "https://www.nhc.sa/en/register-interest/khuzam/"
+        }
+      ],
+      "research_checked_at": "2026-12-08"
     }
   ],
   "common_models": [

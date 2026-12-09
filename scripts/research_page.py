@@ -12,6 +12,7 @@ PRIORITIES = {"추천": 1, "검토": 2, "보류": 3}
 COORDINATE_MAP_LABELS = {"coordinate_matched": "지도 (좌표)", "coordinate_candidate": "지도 (후보)"}
 LANDMARK_TYPES = {
     "shared-model": ("공통 모델", "공통 배치용 모델"),
+    "building": ("Building", "일반 건축물"),
     "tower": ("Tower", "타워"),
     "mosque": ("Mosque", "모스크"),
     "heritage": ("Heritage", "역사 건축물"),

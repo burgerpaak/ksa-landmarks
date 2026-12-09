@@ -1520,6 +1520,48 @@
         "sha256": "c6a899974a95ced5cac31f0639b2c233a1b9a7cb62d34a7aa043b7cb22122de9",
         "thumbnail_position": "50% 15%"
       }
+    ],
+    "N95": [
+      {
+        "file": "research-n95-nhc-4.jpg",
+        "width": 1024,
+        "height": 1536,
+        "alt": "NHC 4의 파란 유리 입면과 NHC 로고",
+        "caption": "도로 쪽에서 올려다본 NHC 4. 굽은 유리 입면과 흰색 상단 띠, 하부의 NHC 로고가 보인다.",
+        "kind": "외관 사진",
+        "source": "Google 지도 · NHC 4 장소 사진",
+        "source_url": "https://www.google.com/maps/place/NHC+4/@24.7967594,46.6332105,3a,75y,90t/data=!3m8!1e2!3m6!1sCIABIhA8TE0eUF6Iaj8JMBXNaSjl!2e10!3e12!7i1024!8i1536!4m2!3m1!1s0x3e2ee3000caadc5f:0xe3e2b7be80067ee5",
+        "original_url": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QLoBGk-7tUHSjE5FJZhn0ZCWTuB3VEwLpHwipBM_SIRLcSJP_k1BsWMmv8lnBdN-ym9DNYmdt16Bmh67Y5FMA3hijHXztlvkxRn5OjX2ebb5HYpFwXJY4Eh2vdWbjs3JW2bEMoDEwQbBpN=w1024-h1536-k-no",
+        "photographer": "F A",
+        "date_note": "Google 지도 촬영 표기 · 2025년 8월",
+        "license": "재사용 조건 미확인",
+        "license_url": null,
+        "accessed_at": "2026-12-08",
+        "processing": "출처 제공 JPEG 유지 · 카드 표시에서만 크롭",
+        "sha256": "ddd31019e170fac787ddcffa12575fa82a1bd259a41b0a857846972770f1254a",
+        "thumbnail_position": "50% 26%"
+      }
+    ],
+    "N97": [
+      {
+        "file": "research-n97-khuzam-sales-center.jpg",
+        "width": 680,
+        "height": 453,
+        "alt": "Khuzam 분양센터의 삼각 패턴 유리 입면과 석재 입구",
+        "caption": "Khuzam 분양센터 계정이 공개한 외관. 삼각형으로 분할된 유리 입면과 돌출된 입구를 함께 볼 수 있다.",
+        "kind": "외관 사진",
+        "source": "Google 지도 · Khuzam 분양센터 계정",
+        "source_url": "https://www.google.com/maps/place/%D9%85%D8%B1%D9%83%D8%B2+%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA+%D9%88%D8%AC%D9%87%D8%A9+%D8%AE%D8%B2%D8%A7%D9%85%E2%80%AD/@24.9375368,46.6301612,3a,100.6y,90t/data=!3m8!1e2!3m6!1sCIHM0ogKEICAgID3877MZA!2e10!3e12!7i680!8i453!4m2!3m1!1s0x3e2eefd889a65b15:0x52792725cd0535b3",
+        "original_url": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tu8SGiqHJFm41ONH7zSZyrqr5Bbh3FoLyfAJXK1ZiQ-PhJNAymdp6woVSQcgYPWP7quO9UMNpmcaGllFmxW_K4XPTiVfB2ZSxq9t_dbb6MZ7xdEE-kaLRNUj3r9O54SfXHVpJC=w680-h453-k-no",
+        "photographer": null,
+        "date_note": "Google 지도 촬영 표기 · 2024년 11월",
+        "license": "재사용 조건 미확인",
+        "license_url": null,
+        "accessed_at": "2026-12-08",
+        "processing": "출처 제공 JPEG 유지 · 카드 표시에서만 크롭",
+        "sha256": "db4eb41ef74480412af6373931107ad241bc7f58f0d1d0d1f29ca450944b4e7a",
+        "thumbnail_position": "65% 50%"
+      }
     ]
   }
 }
