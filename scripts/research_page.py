@@ -365,10 +365,17 @@ def build_research(root: Path, output_dir: Path, palette: str, phase=1):
         if len(ids) != len(candidates) or ids.intersection(c['id'] for c in existing):
             raise ValueError('Duplicate Phase 2 IDs')
     counts = {key: sum(REVIEW_STATES[c["review_status"]] == key for c in candidates) for key in REVIEW_STATES.values()}
+    order_help = (
+        '카드는 도시별로 조사 번호가 작은 순서대로 표시합니다. Phase 2 후보는 추천 등급 평가 전입니다.'
+        if phase == 2 else
+        '카드는 추천 → 검토 → 보류 순으로 표시하며, 추천 등급은 기존 조건·모델링 리소스·캐릭터성을 함께 평가한 의견입니다. 추천은 우선 후보, 검토는 조건이나 자료 보완이 필요한 후보, 보류는 판단 근거가 부족한 후보입니다. 최종 선정과는 구분합니다.'
+    )
     overview, sections = [], []
     for city_key, city, description in cities:
         section_id = city_key
         items = [c for c in candidates if c["city_key"] == city_key]
+        if phase == 2:
+            items.sort(key=lambda c: (c["id"][0], int(c["id"][1:])))
         type_stats = "".join(
             f'<div class="stat"><span class="stat-label">{label}</span><span class="stat-num" data-count-for="{section_id}" data-count-kind="{kind}">{sum(c["kind"] == kind for c in items)}</span></div>'
             for kind, label in ((("shared-model", "모델"),) if city_key == "common" else (("building", "건축물"), ("sculpture", "조형물")))
@@ -396,7 +403,7 @@ def build_research(root: Path, output_dir: Path, palette: str, phase=1):
           <header class="section-head"><div class="section-title"><h2 id="heading-{section_id}">{city}<span class="section-count" aria-live="polite">{len(items)}</span></h2><p>{description}</p></div>
             <div class="section-controls"><button class="comment-filter" type="button" aria-label="{city} 코멘트 있는 카드만 보기" aria-pressed="false" title="{city} 코멘트 있는 카드만 보기" disabled><span class="comment-update-dot" aria-hidden="true"></span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M13 10.5a1.5 1.5 0 0 1-1.5 1.5H6l-3.5 2V4A1.5 1.5 0 0 1 4 2.5h7.5A1.5 1.5 0 0 1 13 4z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg><span class="comment-filter-label"><span>코멘트</span><span class="comment-filter-count" aria-hidden="true">—</span></span></button>
             <div class="display-help"><button type="button" class="help-trigger" aria-label="{city} 표시 기준" aria-describedby="help-{section_id}"><svg aria-hidden="true" viewBox="0 0 20 20"><circle cx="10" cy="10" r="7.5"/><path d="M10 9v5"/><circle class="info-dot" cx="10" cy="6" r=".8"/></svg></button>
-              <p class="help-tooltip" id="help-{section_id}" role="tooltip" hidden>사진의 출처·시점은 상세 정보에서 확인할 수 있습니다. 미확보 이미지는 준비 중으로 표시합니다. 건수는 검색어와 해당 도시의 코멘트 필터를 반영합니다. 코멘트 옆 숫자는 검색 조건에 맞는 코멘트가 있는 카드 수이며, 코멘트 총 개수와는 다릅니다. 카드는 추천 → 검토 → 보류 순으로 표시하며, 추천 등급은 기존 조건·모델링 리소스·캐릭터성을 함께 평가한 의견입니다. 추천은 우선 후보, 검토는 조건이나 자료 보완이 필요한 후보, 보류는 판단 근거가 부족한 후보입니다. 최종 선정과는 구분합니다.</p>
+              <p class="help-tooltip" id="help-{section_id}" role="tooltip" hidden>사진의 출처·시점은 상세 정보에서 확인할 수 있습니다. 미확보 이미지는 준비 중으로 표시합니다. 건수는 검색어와 해당 도시의 코멘트 필터를 반영합니다. 코멘트 옆 숫자는 검색 조건에 맞는 코멘트가 있는 카드 수이며, 코멘트 총 개수와는 다릅니다. {order_help}</p>
             </div></div></header>
           <p class="comment-filter-feedback" role="status" hidden></p><span class="comment-filter-status visually-hidden" role="status"></span>
           <div class="cards-grid">{cards}</div>{designated_section}{extended_section}<p class="section-empty" aria-live="polite"{empty}>아직 등록된 조사 항목이 없습니다.</p></section>''')
@@ -417,7 +424,6 @@ def build_research(root: Path, output_dir: Path, palette: str, phase=1):
     page = page.replace('{{PHASE_NUMBER}}', str(phase))
     if phase == 2:
         page = page.replace('신규 랜드마크 후보의 외형 특징과 조사 자료를 지역별로 모았습니다.', 'Phase 2 선정 후보입니다. 위치와 외관 자료는 추가 확인이 필요합니다.')
-        page = page.replace('카드는 추천 → 검토 → 보류 순으로 표시하며, 추천 등급은 기존 조건·모델링 리소스·캐릭터성을 함께 평가한 의견입니다. 추천은 우선 후보, 검토는 조건이나 자료 보완이 필요한 후보, 보류는 판단 근거가 부족한 후보입니다. 최종 선정과는 구분합니다.', 'Phase 2 후보는 추천 등급 평가 전입니다.')
     for token, value in replacements.items():
         page = page.replace(token, value)
     target = output_dir / ("research/index.html" if phase == 1 else "research/phase2.html")
